@@ -1,7 +1,7 @@
 import type { AboutInfo } from "../types/fe27";
 
 export const aboutInfo: AboutInfo = {
-  title: "About Expo FE 27",
+  title: "Fokus Expo 27",
 
   subtitle: "Explore Your Future, Discover Your Potential",
 

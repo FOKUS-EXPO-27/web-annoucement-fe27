@@ -1,0 +1,1597 @@
+{
+ "version": 1,
+ "likert": [
+  {
+   "value": 0,
+   "label": "Nggak banget"
+  },
+  {
+   "value": 1,
+   "label": "Kurang"
+  },
+  {
+   "value": 2,
+   "label": "Biasa aja"
+  },
+  {
+   "value": 3,
+   "label": "Lumayan"
+  },
+  {
+   "value": 4,
+   "label": "Aku banget"
+  }
+ ],
+ "categories": [
+  {
+   "id": "MED",
+   "name": "Kesehatan & Medis",
+   "legacyCluster": "HEALTH",
+   "majors": [
+    {
+     "id": "kedokteran",
+     "name": "Kedokteran",
+     "nameEn": "Medicine",
+     "reason": "mendiagnosis dan mengobati penyakit"
+    },
+    {
+     "id": "kedokteran-gigi",
+     "name": "Kedokteran Gigi",
+     "nameEn": "Dentistry",
+     "reason": "merawat gigi dengan tangan yang teliti"
+    },
+    {
+     "id": "farmasi",
+     "name": "Farmasi",
+     "nameEn": "Pharmacy",
+     "reason": "memahami obat dan cara kerjanya"
+    },
+    {
+     "id": "keperawatan",
+     "name": "Keperawatan",
+     "nameEn": "Nursing",
+     "reason": "mendampingi dan merawat pasien"
+    },
+    {
+     "id": "kesmas",
+     "name": "Kesehatan Masyarakat",
+     "nameEn": "Public Health",
+     "reason": "mencegah penyakit di masyarakat"
+    },
+    {
+     "id": "kedokteran-hewan",
+     "name": "Kedokteran Hewan",
+     "nameEn": "Veterinary Medicine",
+     "reason": "menjaga kesehatan hewan"
+    }
+   ]
+  },
+  {
+   "id": "TEC",
+   "name": "Teknologi & Komputer",
+   "legacyCluster": "TECH",
+   "majors": [
+    {
+     "id": "informatika",
+     "name": "Teknik Informatika",
+     "nameEn": "Informatics Engineering",
+     "reason": "membangun software lewat logika dan coding"
+    },
+    {
+     "id": "sistem-informasi",
+     "name": "Sistem Informasi",
+     "nameEn": "Information Systems",
+     "reason": "menyambungkan teknologi dengan kebutuhan organisasi"
+    },
+    {
+     "id": "teknik-komputer",
+     "name": "Teknik Komputer",
+     "nameEn": "Computer Engineering",
+     "reason": "memadukan perangkat keras dan lunak"
+    },
+    {
+     "id": "sains-data",
+     "name": "Sains Data",
+     "nameEn": "Data Science",
+     "reason": "menemukan pola dan cerita di balik data"
+    },
+    {
+     "id": "keamanan-siber",
+     "name": "Keamanan Siber",
+     "nameEn": "Cyber Security",
+     "reason": "melindungi sistem dari serangan digital"
+    },
+    {
+     "id": "ai",
+     "name": "Kecerdasan Artifisial",
+     "nameEn": "Artificial Intelligence",
+     "reason": "membuat mesin yang bisa belajar"
+    }
+   ]
+  },
+  {
+   "id": "ENG",
+   "name": "Teknik & Industri",
+   "legacyCluster": "TECH",
+   "majors": [
+    {
+     "id": "teknik-mesin",
+     "name": "Teknik Mesin",
+     "nameEn": "Mechanical Engineering",
+     "reason": "merancang mesin dan benda bergerak"
+    },
+    {
+     "id": "teknik-elektro",
+     "name": "Teknik Elektro",
+     "nameEn": "Electrical Engineering",
+     "reason": "mengolah listrik dan elektronika"
+    },
+    {
+     "id": "teknik-sipil",
+     "name": "Teknik Sipil",
+     "nameEn": "Civil Engineering",
+     "reason": "membangun infrastruktur yang kokoh"
+    },
+    {
+     "id": "teknik-kimia",
+     "name": "Teknik Kimia",
+     "nameEn": "Chemical Engineering",
+     "reason": "mengubah bahan mentah jadi produk skala besar"
+    },
+    {
+     "id": "teknik-industri",
+     "name": "Teknik Industri",
+     "nameEn": "Industrial Engineering",
+     "reason": "membuat proses kerja lebih efisien"
+    },
+    {
+     "id": "teknik-lingkungan",
+     "name": "Teknik Lingkungan",
+     "nameEn": "Environmental Engineering",
+     "reason": "merancang solusi limbah dan pencemaran"
+    },
+    {
+     "id": "teknik-material",
+     "name": "Teknik Material",
+     "nameEn": "Materials Engineering",
+     "reason": "menciptakan bahan yang lebih kuat dan ringan"
+    }
+   ]
+  },
+  {
+   "id": "BUS",
+   "name": "Bisnis, Ekonomi & Manajemen",
+   "legacyCluster": "BIZ",
+   "majors": [
+    {
+     "id": "manajemen",
+     "name": "Manajemen",
+     "nameEn": "Management",
+     "reason": "memimpin tim dan mengambil keputusan"
+    },
+    {
+     "id": "akuntansi",
+     "name": "Akuntansi",
+     "nameEn": "Accounting",
+     "reason": "mencatat dan memeriksa keuangan dengan teliti"
+    },
+    {
+     "id": "ekonomi",
+     "name": "Ilmu Ekonomi",
+     "nameEn": "Economics",
+     "reason": "menganalisis uang, pasar, dan kebijakan"
+    },
+    {
+     "id": "adm-bisnis",
+     "name": "Administrasi Bisnis",
+     "nameEn": "Business Administration",
+     "reason": "menjalankan operasional perusahaan dengan rapi"
+    },
+    {
+     "id": "kewirausahaan",
+     "name": "Kewirausahaan",
+     "nameEn": "Entrepreneurship",
+     "reason": "memulai usaha dari ide sendiri"
+    },
+    {
+     "id": "bisnis-digital",
+     "name": "Bisnis Digital",
+     "nameEn": "Digital Business",
+     "reason": "mengembangkan usaha lewat teknologi"
+    }
+   ]
+  },
+  {
+   "id": "SCI",
+   "name": "Sains & Matematika",
+   "legacyCluster": "TECH",
+   "majors": [
+    {
+     "id": "matematika",
+     "name": "Matematika",
+     "nameEn": "Mathematics",
+     "reason": "menyukai logika dan pembuktian"
+    },
+    {
+     "id": "fisika",
+     "name": "Fisika",
+     "nameEn": "Physics",
+     "reason": "memahami hukum dasar alam"
+    },
+    {
+     "id": "kimia",
+     "name": "Kimia",
+     "nameEn": "Chemistry",
+     "reason": "meneliti zat dan reaksinya"
+    },
+    {
+     "id": "biologi",
+     "name": "Biologi",
+     "nameEn": "Biology",
+     "reason": "meneliti makhluk hidup"
+    },
+    {
+     "id": "statistika",
+     "name": "Statistika",
+     "nameEn": "Statistics",
+     "reason": "menarik kesimpulan yang sah dari data"
+    },
+    {
+     "id": "astronomi",
+     "name": "Astronomi",
+     "nameEn": "Astronomy",
+     "reason": "meneliti bintang, planet, dan semesta"
+    }
+   ]
+  },
+  {
+   "id": "SOC",
+   "name": "Sosial & Humaniora",
+   "legacyCluster": "SOC",
+   "majors": [
+    {
+     "id": "psikologi",
+     "name": "Psikologi",
+     "nameEn": "Psychology",
+     "reason": "memahami pikiran dan perilaku"
+    },
+    {
+     "id": "sosiologi",
+     "name": "Sosiologi",
+     "nameEn": "Sociology",
+     "reason": "membaca pola kehidupan masyarakat"
+    },
+    {
+     "id": "komunikasi",
+     "name": "Ilmu Komunikasi",
+     "nameEn": "Communication Studies",
+     "reason": "menyampaikan pesan lewat media"
+    },
+    {
+     "id": "hi",
+     "name": "Hubungan Internasional",
+     "nameEn": "International Relations",
+     "reason": "tertarik pada isu antarnegara dan diplomasi"
+    },
+    {
+     "id": "politik",
+     "name": "Ilmu Politik",
+     "nameEn": "Political Science",
+     "reason": "memahami kekuasaan dan kebijakan publik"
+    },
+    {
+     "id": "hukum",
+     "name": "Ilmu Hukum",
+     "nameEn": "Law",
+     "reason": "membela keadilan lewat aturan dan argumen"
+    },
+    {
+     "id": "sejarah",
+     "name": "Sejarah",
+     "nameEn": "History",
+     "reason": "menelusuri peristiwa masa lalu"
+    }
+   ]
+  },
+  {
+   "id": "ART",
+   "name": "Seni, Desain & Industri Kreatif",
+   "legacyCluster": "ART",
+   "majors": [
+    {
+     "id": "dkv",
+     "name": "Desain Komunikasi Visual",
+     "nameEn": "Visual Communication Design",
+     "reason": "menyampaikan ide lewat visual"
+    },
+    {
+     "id": "desain-interior",
+     "name": "Desain Interior",
+     "nameEn": "Interior Design",
+     "reason": "menata ruang agar nyaman dan indah"
+    },
+    {
+     "id": "arsitektur",
+     "name": "Arsitektur",
+     "nameEn": "Architecture",
+     "reason": "merancang bangunan yang fungsional dan indah"
+    },
+    {
+     "id": "desain-produk",
+     "name": "Desain Produk",
+     "nameEn": "Product Design",
+     "reason": "merancang barang yang enak dipakai"
+    },
+    {
+     "id": "animasi",
+     "name": "Animasi",
+     "nameEn": "Animation",
+     "reason": "menghidupkan karakter dan gerak"
+    },
+    {
+     "id": "film-tv",
+     "name": "Film dan Televisi",
+     "nameEn": "Film and Television",
+     "reason": "bercerita lewat gambar bergerak"
+    }
+   ]
+  },
+  {
+   "id": "EDU",
+   "name": "Pendidikan & Bahasa",
+   "legacyCluster": "SOC",
+   "majors": [
+    {
+     "id": "pend-inggris",
+     "name": "Pendidikan Bahasa Inggris",
+     "nameEn": "English Education",
+     "reason": "senang mengajarkan bahasa Inggris"
+    },
+    {
+     "id": "pend-matematika",
+     "name": "Pendidikan Matematika",
+     "nameEn": "Mathematics Education",
+     "reason": "senang membuat matematika mudah dipahami"
+    },
+    {
+     "id": "pend-biologi",
+     "name": "Pendidikan Biologi",
+     "nameEn": "Biology Education",
+     "reason": "senang mengajarkan ilmu kehidupan"
+    },
+    {
+     "id": "pend-bindo",
+     "name": "Pendidikan Bahasa Indonesia",
+     "nameEn": "Indonesian Language Education",
+     "reason": "senang mengajarkan bahasa dan sastra Indonesia"
+    },
+    {
+     "id": "paud",
+     "name": "Pendidikan Anak Usia Dini",
+     "nameEn": "Early Childhood Education",
+     "reason": "sabar mendampingi tumbuh kembang anak"
+    },
+    {
+     "id": "linguistik",
+     "name": "Linguistik",
+     "nameEn": "Linguistics",
+     "reason": "meneliti cara kerja bahasa"
+    }
+   ]
+  },
+  {
+   "id": "AGR",
+   "name": "Pertanian, Pangan & Lingkungan",
+   "legacyCluster": "TECH",
+   "majors": [
+    {
+     "id": "agronomi",
+     "name": "Agronomi",
+     "nameEn": "Agronomy",
+     "reason": "mengembangkan budidaya tanaman"
+    },
+    {
+     "id": "teknik-pertanian",
+     "name": "Teknik Pertanian",
+     "nameEn": "Agricultural Engineering",
+     "reason": "membuat alat dan sistem pertanian"
+    },
+    {
+     "id": "teknologi-pangan",
+     "name": "Teknologi Pangan",
+     "nameEn": "Food Technology",
+     "reason": "mengolah makanan yang aman dan awet"
+    },
+    {
+     "id": "perikanan",
+     "name": "Perikanan",
+     "nameEn": "Fisheries",
+     "reason": "mengelola sumber daya ikan"
+    },
+    {
+     "id": "peternakan",
+     "name": "Peternakan",
+     "nameEn": "Animal Science",
+     "reason": "mengembangkan hewan ternak"
+    },
+    {
+     "id": "kehutanan",
+     "name": "Kehutanan",
+     "nameEn": "Forestry",
+     "reason": "menjaga dan mengelola hutan"
+    }
+   ]
+  },
+  {
+   "id": "MAR",
+   "name": "Maritim, Transportasi & Penerbangan",
+   "legacyCluster": "TECH",
+   "majors": [
+    {
+     "id": "teknik-perkapalan",
+     "name": "Teknik Perkapalan",
+     "nameEn": "Naval Architecture",
+     "reason": "merancang dan membangun kapal"
+    },
+    {
+     "id": "teknik-kelautan",
+     "name": "Teknik Kelautan",
+     "nameEn": "Ocean Engineering",
+     "reason": "membangun struktur di laut dan pantai"
+    },
+    {
+     "id": "ilmu-kelautan",
+     "name": "Ilmu Kelautan",
+     "nameEn": "Marine Science",
+     "reason": "meneliti ekosistem laut"
+    },
+    {
+     "id": "transportasi-laut",
+     "name": "Transportasi Laut",
+     "nameEn": "Marine Transportation",
+     "reason": "mengatur pelayaran dan logistik laut"
+    },
+    {
+     "id": "teknik-dirgantara",
+     "name": "Teknik Dirgantara",
+     "nameEn": "Aerospace Engineering",
+     "reason": "merancang pesawat dan wahana terbang"
+    },
+    {
+     "id": "teknik-transportasi",
+     "name": "Teknik Transportasi",
+     "nameEn": "Transportation Engineering",
+     "reason": "merancang sistem transportasi yang lancar"
+    }
+   ]
+  }
+ ],
+ "stage1": [
+  {
+   "id": "s1-MED-1",
+   "categoryId": "MED",
+   "type": "minat",
+   "text": "Aku penasaran gimana tubuh bisa sakit dan cara menyembuhkannya."
+  },
+  {
+   "id": "s1-TEC-1",
+   "categoryId": "TEC",
+   "type": "minat",
+   "text": "Aku suka cari tahu gimana aplikasi atau game dibuat."
+  },
+  {
+   "id": "s1-ENG-1",
+   "categoryId": "ENG",
+   "type": "minat",
+   "text": "Aku suka membongkar atau mencari tahu cara kerja mesin, bangunan, atau pabrik."
+  },
+  {
+   "id": "s1-BUS-1",
+   "categoryId": "BUS",
+   "type": "minat",
+   "text": "Aku tertarik sama cara bisnis menghasilkan uang dan berkembang."
+  },
+  {
+   "id": "s1-SCI-1",
+   "categoryId": "SCI",
+   "type": "minat",
+   "text": "Aku sering bertanya \"kenapa bisa begitu?\" soal alam dan ingin membuktikannya."
+  },
+  {
+   "id": "s1-SOC-1",
+   "categoryId": "SOC",
+   "type": "minat",
+   "text": "Aku penasaran kenapa orang dan masyarakat bersikap seperti itu."
+  },
+  {
+   "id": "s1-ART-1",
+   "categoryId": "ART",
+   "type": "minat",
+   "text": "Aku suka bikin karya visual, video, atau desain."
+  },
+  {
+   "id": "s1-EDU-1",
+   "categoryId": "EDU",
+   "type": "minat",
+   "text": "Aku senang menjelaskan sesuatu sampai orang lain paham."
+  },
+  {
+   "id": "s1-AGR-1",
+   "categoryId": "AGR",
+   "type": "minat",
+   "text": "Aku tertarik sama asal makanan kita dan cara menjaga alam yang menghasilkannya."
+  },
+  {
+   "id": "s1-MAR-1",
+   "categoryId": "MAR",
+   "type": "minat",
+   "text": "Aku antusias sama kapal, pesawat, laut, atau sistem transportasi."
+  },
+  {
+   "id": "s1-MED-2",
+   "categoryId": "MED",
+   "type": "bakat",
+   "text": "Aku bisa tetap tenang waktu ada orang yang sakit atau terluka."
+  },
+  {
+   "id": "s1-TEC-2",
+   "categoryId": "TEC",
+   "type": "bakat",
+   "text": "Aku cukup sabar mencari penyebab error sampai ketemu."
+  },
+  {
+   "id": "s1-ENG-2",
+   "categoryId": "ENG",
+   "type": "bakat",
+   "text": "Aku lumayan jago menerapkan hitungan fisika ke benda nyata."
+  },
+  {
+   "id": "s1-BUS-2",
+   "categoryId": "BUS",
+   "type": "bakat",
+   "text": "Aku sering bisa lihat peluang atau mengatur tim buat capai target."
+  },
+  {
+   "id": "s1-SCI-2",
+   "categoryId": "SCI",
+   "type": "bakat",
+   "text": "Aku menikmati soal sulit yang butuh mikir lama."
+  },
+  {
+   "id": "s1-SOC-2",
+   "categoryId": "SOC",
+   "type": "bakat",
+   "text": "Aku enak diajak diskusi dan bisa melihat banyak sudut pandang."
+  },
+  {
+   "id": "s1-ART-2",
+   "categoryId": "ART",
+   "type": "bakat",
+   "text": "Aku peka sama warna, bentuk, dan tampilan yang kurang pas."
+  },
+  {
+   "id": "s1-EDU-2",
+   "categoryId": "EDU",
+   "type": "bakat",
+   "text": "Aku peka sama pilihan kata dan cara bicara yang tepat."
+  },
+  {
+   "id": "s1-AGR-2",
+   "categoryId": "AGR",
+   "type": "bakat",
+   "text": "Aku betah dan telaten mengurus tanaman atau hewan di luar ruangan."
+  },
+  {
+   "id": "s1-MAR-2",
+   "categoryId": "MAR",
+   "type": "bakat",
+   "text": "Aku gampang membayangkan rute, arah, dan pergerakan kendaraan."
+  }
+ ],
+ "stage2": {
+  "MED": [
+   {
+    "id": "s2-MED-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "kedokteran",
+      "text": "Cari tahu penyebab orang jatuh sakit"
+     },
+     {
+      "majorId": "kedokteran-gigi",
+      "text": "Lihat cara gigi dan senyum diperbaiki"
+     },
+     {
+      "majorId": "farmasi",
+      "text": "Cari tahu cara obat bekerja"
+     },
+     {
+      "majorId": "keperawatan",
+      "text": "Merawat orang sampai pulih"
+     },
+     {
+      "majorId": "kesmas",
+      "text": "Bikin kampanye hidup sehat"
+     },
+     {
+      "majorId": "kedokteran-hewan",
+      "text": "Merawat hewan yang sakit"
+     }
+    ]
+   },
+   {
+    "id": "s2-MED-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "kedokteran",
+      "text": "Menebak masalah dari gejala yang rumit"
+     },
+     {
+      "majorId": "kedokteran-gigi",
+      "text": "Kerja tangan yang super detail"
+     },
+     {
+      "majorId": "farmasi",
+      "text": "Teliti soal takaran dan komposisi"
+     },
+     {
+      "majorId": "keperawatan",
+      "text": "Sabar menemani orang yang lagi susah"
+     },
+     {
+      "majorId": "kesmas",
+      "text": "Mengajak banyak orang berubah"
+     },
+     {
+      "majorId": "kedokteran-hewan",
+      "text": "Peka sama perilaku hewan"
+     }
+    ]
+   },
+   {
+    "id": "s2-MED-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "kedokteran",
+      "text": "Memecahkan studi kasus pasien"
+     },
+     {
+      "majorId": "kedokteran-gigi",
+      "text": "Praktik membuat model yang presisi"
+     },
+     {
+      "majorId": "farmasi",
+      "text": "Meracik dan menguji sampel di lab"
+     },
+     {
+      "majorId": "keperawatan",
+      "text": "Simulasi merawat pasien langsung"
+     },
+     {
+      "majorId": "kesmas",
+      "text": "Survei kesehatan di lingkungan sekitar"
+     },
+     {
+      "majorId": "kedokteran-hewan",
+      "text": "Mengamati dan memeriksa hewan"
+     }
+    ]
+   }
+  ],
+  "TEC": [
+   {
+    "id": "s2-TEC-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "informatika",
+      "text": "Ngoding bikin aplikasi sendiri"
+     },
+     {
+      "majorId": "sistem-informasi",
+      "text": "Merapikan cara kerja organisasi pakai aplikasi"
+     },
+     {
+      "majorId": "teknik-komputer",
+      "text": "Merakit robot atau alat pintar"
+     },
+     {
+      "majorId": "sains-data",
+      "text": "Cari pola menarik dari data"
+     },
+     {
+      "majorId": "keamanan-siber",
+      "text": "Belajar cara hacker dan menangkalnya"
+     },
+     {
+      "majorId": "ai",
+      "text": "Melatih AI mengenali gambar atau suara"
+     }
+    ]
+   },
+   {
+    "id": "s2-TEC-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "informatika",
+      "text": "Menyusun logika langkah demi langkah"
+     },
+     {
+      "majorId": "sistem-informasi",
+      "text": "Menerjemahkan maunya orang jadi rencana sistem"
+     },
+     {
+      "majorId": "teknik-komputer",
+      "text": "Mengutak-atik komponen elektronik"
+     },
+     {
+      "majorId": "sains-data",
+      "text": "Membaca angka dan grafik"
+     },
+     {
+      "majorId": "keamanan-siber",
+      "text": "Menemukan celah yang dilewatkan orang"
+     },
+     {
+      "majorId": "ai",
+      "text": "Memahami matematika di balik program pintar"
+     }
+    ]
+   },
+   {
+    "id": "s2-TEC-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "informatika",
+      "text": "Proyek membuat program dari nol"
+     },
+     {
+      "majorId": "sistem-informasi",
+      "text": "Wawancara pengguna lalu merancang solusi"
+     },
+     {
+      "majorId": "teknik-komputer",
+      "text": "Praktik menyolder dan memprogram alat"
+     },
+     {
+      "majorId": "sains-data",
+      "text": "Menganalisis data sampai ada kesimpulan"
+     },
+     {
+      "majorId": "keamanan-siber",
+      "text": "Tantangan capture the flag"
+     },
+     {
+      "majorId": "ai",
+      "text": "Eksperimen melatih model sampai akurat"
+     }
+    ]
+   }
+  ],
+  "ENG": [
+   {
+    "id": "s2-ENG-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "teknik-mesin",
+      "text": "Membongkar dan memperbaiki mesin"
+     },
+     {
+      "majorId": "teknik-elektro",
+      "text": "Merangkai listrik dan sensor"
+     },
+     {
+      "majorId": "teknik-sipil",
+      "text": "Melihat proyek jembatan atau gedung"
+     },
+     {
+      "majorId": "teknik-kimia",
+      "text": "Cari tahu cara pabrik mengolah bahan"
+     },
+     {
+      "majorId": "teknik-industri",
+      "text": "Bikin antrean atau alur kerja lebih cepat"
+     },
+     {
+      "majorId": "teknik-lingkungan",
+      "text": "Mengolah limbah dan air kotor"
+     },
+     {
+      "majorId": "teknik-material",
+      "text": "Cari tahu kenapa bahan bisa kuat"
+     }
+    ]
+   },
+   {
+    "id": "s2-ENG-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "teknik-mesin",
+      "text": "Memahami gerak dan gaya pada alat"
+     },
+     {
+      "majorId": "teknik-elektro",
+      "text": "Memahami rangkaian dan arus"
+     },
+     {
+      "majorId": "teknik-sipil",
+      "text": "Menghitung kekuatan struktur"
+     },
+     {
+      "majorId": "teknik-kimia",
+      "text": "Menghitung reaksi dan takaran bahan"
+     },
+     {
+      "majorId": "teknik-industri",
+      "text": "Mengatur orang, waktu, dan sumber daya"
+     },
+     {
+      "majorId": "teknik-lingkungan",
+      "text": "Mencari solusi teknis masalah lingkungan"
+     },
+     {
+      "majorId": "teknik-material",
+      "text": "Membandingkan sifat logam, plastik, keramik"
+     }
+    ]
+   },
+   {
+    "id": "s2-ENG-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "teknik-mesin",
+      "text": "Merakit mekanisme yang bisa bergerak"
+     },
+     {
+      "majorId": "teknik-elektro",
+      "text": "Praktik membuat rangkaian elektronik"
+     },
+     {
+      "majorId": "teknik-sipil",
+      "text": "Lomba jembatan stik es krim"
+     },
+     {
+      "majorId": "teknik-kimia",
+      "text": "Merancang proses produksi dari lab ke pabrik"
+     },
+     {
+      "majorId": "teknik-industri",
+      "text": "Menganalisis lalu memperbaiki sebuah proses"
+     },
+     {
+      "majorId": "teknik-lingkungan",
+      "text": "Merancang alat penjernih air"
+     },
+     {
+      "majorId": "teknik-material",
+      "text": "Menguji ketahanan berbagai bahan"
+     }
+    ]
+   }
+  ],
+  "BUS": [
+   {
+    "id": "s2-BUS-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "manajemen",
+      "text": "Jadi ketua proyek dan atur strategi"
+     },
+     {
+      "majorId": "akuntansi",
+      "text": "Merapikan catatan keuangan"
+     },
+     {
+      "majorId": "ekonomi",
+      "text": "Cari tahu kenapa harga bisa naik"
+     },
+     {
+      "majorId": "adm-bisnis",
+      "text": "Belajar cara kantor dijalankan"
+     },
+     {
+      "majorId": "kewirausahaan",
+      "text": "Jualan produk buatan sendiri"
+     },
+     {
+      "majorId": "bisnis-digital",
+      "text": "Bikin toko online dan konten promosi"
+     }
+    ]
+   },
+   {
+    "id": "s2-BUS-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "manajemen",
+      "text": "Memimpin dan membagi tugas"
+     },
+     {
+      "majorId": "akuntansi",
+      "text": "Teliti mengecek angka sampai pas"
+     },
+     {
+      "majorId": "ekonomi",
+      "text": "Menganalisis sebab-akibat kebijakan"
+     },
+     {
+      "majorId": "adm-bisnis",
+      "text": "Mengurus dokumen dan koordinasi"
+     },
+     {
+      "majorId": "kewirausahaan",
+      "text": "Berani mencoba dan meyakinkan pembeli"
+     },
+     {
+      "majorId": "bisnis-digital",
+      "text": "Membaca tren dan perilaku netizen"
+     }
+    ]
+   },
+   {
+    "id": "s2-BUS-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "manajemen",
+      "text": "Studi kasus strategi perusahaan"
+     },
+     {
+      "majorId": "akuntansi",
+      "text": "Menyusun laporan keuangan"
+     },
+     {
+      "majorId": "ekonomi",
+      "text": "Riset kondisi ekonomi daerah"
+     },
+     {
+      "majorId": "adm-bisnis",
+      "text": "Simulasi mengelola operasional perusahaan"
+     },
+     {
+      "majorId": "kewirausahaan",
+      "text": "Membuka stan usaha sungguhan"
+     },
+     {
+      "majorId": "bisnis-digital",
+      "text": "Merancang kampanye digital lalu cek hasilnya"
+     }
+    ]
+   }
+  ],
+  "SCI": [
+   {
+    "id": "s2-SCI-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "matematika",
+      "text": "Memecahkan teka-teki logika"
+     },
+     {
+      "majorId": "fisika",
+      "text": "Cari tahu hukum di balik gerak dan energi"
+     },
+     {
+      "majorId": "kimia",
+      "text": "Mengamati reaksi zat"
+     },
+     {
+      "majorId": "biologi",
+      "text": "Mengamati makhluk hidup dan sel"
+     },
+     {
+      "majorId": "statistika",
+      "text": "Menghitung peluang suatu kejadian"
+     },
+     {
+      "majorId": "astronomi",
+      "text": "Mengamati langit dan planet"
+     }
+    ]
+   },
+   {
+    "id": "s2-SCI-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "matematika",
+      "text": "Berpikir abstrak dan runtut"
+     },
+     {
+      "majorId": "fisika",
+      "text": "Memodelkan kejadian alam pakai rumus"
+     },
+     {
+      "majorId": "kimia",
+      "text": "Teliti bekerja dengan bahan lab"
+     },
+     {
+      "majorId": "biologi",
+      "text": "Mengamati detail dan mengelompokkan"
+     },
+     {
+      "majorId": "statistika",
+      "text": "Menilai apakah data bisa dipercaya"
+     },
+     {
+      "majorId": "astronomi",
+      "text": "Membayangkan skala ruang dan waktu"
+     }
+    ]
+   },
+   {
+    "id": "s2-SCI-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "matematika",
+      "text": "Membuktikan suatu rumus"
+     },
+     {
+      "majorId": "fisika",
+      "text": "Eksperimen menguji teori fisika"
+     },
+     {
+      "majorId": "kimia",
+      "text": "Praktikum mereaksikan dan mengukur zat"
+     },
+     {
+      "majorId": "biologi",
+      "text": "Meneliti spesimen pakai mikroskop"
+     },
+     {
+      "majorId": "statistika",
+      "text": "Bikin survei lalu mengujinya"
+     },
+     {
+      "majorId": "astronomi",
+      "text": "Mengolah data pengamatan teleskop"
+     }
+    ]
+   }
+  ],
+  "SOC": [
+   {
+    "id": "s2-SOC-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "psikologi",
+      "text": "Memahami alasan di balik perilaku orang"
+     },
+     {
+      "majorId": "sosiologi",
+      "text": "Mengamati kebiasaan suatu komunitas"
+     },
+     {
+      "majorId": "komunikasi",
+      "text": "Bikin podcast atau liputan"
+     },
+     {
+      "majorId": "hi",
+      "text": "Ikuti isu dunia dan budaya negara lain"
+     },
+     {
+      "majorId": "politik",
+      "text": "Membahas pemilu dan kebijakan"
+     },
+     {
+      "majorId": "hukum",
+      "text": "Membedah kasus yang lagi ramai"
+     },
+     {
+      "majorId": "sejarah",
+      "text": "Menelusuri kisah masa lalu"
+     }
+    ]
+   },
+   {
+    "id": "s2-SOC-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "psikologi",
+      "text": "Mendengarkan curhat dan membaca perasaan"
+     },
+     {
+      "majorId": "sosiologi",
+      "text": "Melihat akar masalah sosial"
+     },
+     {
+      "majorId": "komunikasi",
+      "text": "Menyampaikan pesan biar gampang dipahami"
+     },
+     {
+      "majorId": "hi",
+      "text": "Berdiplomasi dalam bahasa asing"
+     },
+     {
+      "majorId": "politik",
+      "text": "Membaca kepentingan tiap kelompok"
+     },
+     {
+      "majorId": "hukum",
+      "text": "Berargumen dengan dasar yang kuat"
+     },
+     {
+      "majorId": "sejarah",
+      "text": "Mengingat cerita dan memeriksa sumber"
+     }
+    ]
+   },
+   {
+    "id": "s2-SOC-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "psikologi",
+      "text": "Observasi dan wawancara seseorang"
+     },
+     {
+      "majorId": "sosiologi",
+      "text": "Penelitian lapangan di masyarakat"
+     },
+     {
+      "majorId": "komunikasi",
+      "text": "Produksi berita atau kampanye"
+     },
+     {
+      "majorId": "hi",
+      "text": "Simulasi sidang PBB"
+     },
+     {
+      "majorId": "politik",
+      "text": "Menganalisis sebuah kebijakan publik"
+     },
+     {
+      "majorId": "hukum",
+      "text": "Sidang semu"
+     },
+     {
+      "majorId": "sejarah",
+      "text": "Riset arsip atau wawancara saksi"
+     }
+    ]
+   }
+  ],
+  "ART": [
+   {
+    "id": "s2-ART-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "dkv",
+      "text": "Desain poster dan logo"
+     },
+     {
+      "majorId": "desain-interior",
+      "text": "Menata ulang kamar atau kafe"
+     },
+     {
+      "majorId": "arsitektur",
+      "text": "Menggambar rumah impian"
+     },
+     {
+      "majorId": "desain-produk",
+      "text": "Memperbaiki desain barang sehari-hari"
+     },
+     {
+      "majorId": "animasi",
+      "text": "Bikin karakter yang bisa bergerak"
+     },
+     {
+      "majorId": "film-tv",
+      "text": "Syuting dan mengedit film pendek"
+     }
+    ]
+   },
+   {
+    "id": "s2-ART-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "dkv",
+      "text": "Membuat pesan jadi enak dilihat"
+     },
+     {
+      "majorId": "desain-interior",
+      "text": "Memadukan furnitur, warna, dan cahaya"
+     },
+     {
+      "majorId": "arsitektur",
+      "text": "Membayangkan ruang dalam 3D"
+     },
+     {
+      "majorId": "desain-produk",
+      "text": "Memikirkan kenyamanan pengguna"
+     },
+     {
+      "majorId": "animasi",
+      "text": "Menggambar ekspresi dan gerakan"
+     },
+     {
+      "majorId": "film-tv",
+      "text": "Menyusun cerita dan mengarahkan orang"
+     }
+    ]
+   },
+   {
+    "id": "s2-ART-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "dkv",
+      "text": "Proyek identitas visual sebuah merek"
+     },
+     {
+      "majorId": "desain-interior",
+      "text": "Membuat maket ruangan"
+     },
+     {
+      "majorId": "arsitektur",
+      "text": "Merancang denah dan maket gedung"
+     },
+     {
+      "majorId": "desain-produk",
+      "text": "Membuat prototipe lalu dicoba orang"
+     },
+     {
+      "majorId": "animasi",
+      "text": "Membuat animasi pendek"
+     },
+     {
+      "majorId": "film-tv",
+      "text": "Produksi film bareng tim"
+     }
+    ]
+   }
+  ],
+  "EDU": [
+   {
+    "id": "s2-EDU-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "pend-inggris",
+      "text": "Ngajarin teman bahasa Inggris"
+     },
+     {
+      "majorId": "pend-matematika",
+      "text": "Ngajarin teman soal matematika"
+     },
+     {
+      "majorId": "pend-biologi",
+      "text": "Mengajak adik kelas praktikum biologi"
+     },
+     {
+      "majorId": "pend-bindo",
+      "text": "Membimbing teman menulis"
+     },
+     {
+      "majorId": "paud",
+      "text": "Main sambil belajar bareng anak kecil"
+     },
+     {
+      "majorId": "linguistik",
+      "text": "Cari tahu asal-usul kata dan logat"
+     }
+    ]
+   },
+   {
+    "id": "s2-EDU-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "pend-inggris",
+      "text": "Bicara bahasa Inggris dengan pede"
+     },
+     {
+      "majorId": "pend-matematika",
+      "text": "Menyederhanakan hitungan yang rumit"
+     },
+     {
+      "majorId": "pend-biologi",
+      "text": "Menjelaskan proses tubuh dan alam"
+     },
+     {
+      "majorId": "pend-bindo",
+      "text": "Menyunting tulisan dan membahas sastra"
+     },
+     {
+      "majorId": "paud",
+      "text": "Sabar dan luwes menghadapi anak"
+     },
+     {
+      "majorId": "linguistik",
+      "text": "Mengenali pola bunyi dan tata bahasa"
+     }
+    ]
+   },
+   {
+    "id": "s2-EDU-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "pend-inggris",
+      "text": "Praktik mengajar pakai bahasa Inggris"
+     },
+     {
+      "majorId": "pend-matematika",
+      "text": "Bikin media belajar matematika"
+     },
+     {
+      "majorId": "pend-biologi",
+      "text": "Memandu pengamatan di lab atau kebun"
+     },
+     {
+      "majorId": "pend-bindo",
+      "text": "Mengadakan kelas menulis"
+     },
+     {
+      "majorId": "paud",
+      "text": "Merancang permainan edukatif"
+     },
+     {
+      "majorId": "linguistik",
+      "text": "Meneliti bahasa gaul atau bahasa daerah"
+     }
+    ]
+   }
+  ],
+  "AGR": [
+   {
+    "id": "s2-AGR-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "agronomi",
+      "text": "Menanam dan bikin panen melimpah"
+     },
+     {
+      "majorId": "teknik-pertanian",
+      "text": "Bikin penyiram tanaman otomatis"
+     },
+     {
+      "majorId": "teknologi-pangan",
+      "text": "Bereksperimen bikin makanan baru"
+     },
+     {
+      "majorId": "perikanan",
+      "text": "Membudidayakan ikan atau udang"
+     },
+     {
+      "majorId": "peternakan",
+      "text": "Mengelola peternakan yang produktif"
+     },
+     {
+      "majorId": "kehutanan",
+      "text": "Menjelajah hutan dan menjaganya"
+     }
+    ]
+   },
+   {
+    "id": "s2-AGR-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "agronomi",
+      "text": "Telaten merawat tanaman"
+     },
+     {
+      "majorId": "teknik-pertanian",
+      "text": "Merancang alat buat petani"
+     },
+     {
+      "majorId": "teknologi-pangan",
+      "text": "Peka soal rasa, tekstur, dan kebersihan"
+     },
+     {
+      "majorId": "perikanan",
+      "text": "Memantau kualitas air kolam"
+     },
+     {
+      "majorId": "peternakan",
+      "text": "Mengatur pakan dan kandang"
+     },
+     {
+      "majorId": "kehutanan",
+      "text": "Mengenali pohon dan kondisi alam"
+     }
+    ]
+   },
+   {
+    "id": "s2-AGR-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "agronomi",
+      "text": "Uji coba pupuk di kebun"
+     },
+     {
+      "majorId": "teknik-pertanian",
+      "text": "Merakit teknologi untuk lahan"
+     },
+     {
+      "majorId": "teknologi-pangan",
+      "text": "Menguji daya tahan produk makanan"
+     },
+     {
+      "majorId": "perikanan",
+      "text": "Praktik di tambak atau pelabuhan ikan"
+     },
+     {
+      "majorId": "peternakan",
+      "text": "Praktik langsung di kandang"
+     },
+     {
+      "majorId": "kehutanan",
+      "text": "Ekspedisi mendata isi hutan"
+     }
+    ]
+   }
+  ],
+  "MAR": [
+   {
+    "id": "s2-MAR-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Kalau ada waktu seharian, kamu paling pengin…",
+    "options": [
+     {
+      "majorId": "teknik-perkapalan",
+      "text": "Merancang bentuk kapal"
+     },
+     {
+      "majorId": "teknik-kelautan",
+      "text": "Cari tahu cara bangunan lepas pantai berdiri"
+     },
+     {
+      "majorId": "ilmu-kelautan",
+      "text": "Menyelam dan meneliti terumbu karang"
+     },
+     {
+      "majorId": "transportasi-laut",
+      "text": "Atur jalur kapal dan pelabuhan"
+     },
+     {
+      "majorId": "teknik-dirgantara",
+      "text": "Cari tahu kenapa pesawat bisa terbang"
+     },
+     {
+      "majorId": "teknik-transportasi",
+      "text": "Mengurai kemacetan kota"
+     }
+    ]
+   },
+   {
+    "id": "s2-MAR-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Teman-teman biasanya mengandalkan kamu buat…",
+    "options": [
+     {
+      "majorId": "teknik-perkapalan",
+      "text": "Menghitung daya apung dan kestabilan"
+     },
+     {
+      "majorId": "teknik-kelautan",
+      "text": "Menghitung efek gelombang pada struktur"
+     },
+     {
+      "majorId": "ilmu-kelautan",
+      "text": "Mengamati kehidupan dan kondisi laut"
+     },
+     {
+      "majorId": "transportasi-laut",
+      "text": "Menyusun jadwal dan muatan"
+     },
+     {
+      "majorId": "teknik-dirgantara",
+      "text": "Memahami aerodinamika"
+     },
+     {
+      "majorId": "teknik-transportasi",
+      "text": "Membaca arus kendaraan dan peta"
+     }
+    ]
+   },
+   {
+    "id": "s2-MAR-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Tugas sekolah paling seru menurutmu…",
+    "options": [
+     {
+      "majorId": "teknik-perkapalan",
+      "text": "Lomba membuat miniatur kapal"
+     },
+     {
+      "majorId": "teknik-kelautan",
+      "text": "Merancang pemecah ombak"
+     },
+     {
+      "majorId": "ilmu-kelautan",
+      "text": "Ambil sampel di pesisir"
+     },
+     {
+      "majorId": "transportasi-laut",
+      "text": "Simulasi logistik pelabuhan"
+     },
+     {
+      "majorId": "teknik-dirgantara",
+      "text": "Membuat dan menguji pesawat model"
+     },
+     {
+      "majorId": "teknik-transportasi",
+      "text": "Merancang rute transportasi umum"
+     }
+    ]
+   }
+  ]
+ }
+}
