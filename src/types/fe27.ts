@@ -1,5 +1,20 @@
 
 
+export interface AboutInfo {
+  title: string;
+  subtitle: string;
+  description: string;
+  theme: string;
+  objectives: string[];
+  highlights: {
+    title: string;
+    description: string;
+  }[];
+  eventInfo: {
+    label: string;
+    value: string;
+  }[];
+}
 
 export interface Sponsor {
     id: number;
