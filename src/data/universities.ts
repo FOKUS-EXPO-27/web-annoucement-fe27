@@ -1,88 +1,289 @@
-
 import type { University } from "../types/fe27";
 
 export const universities: University[] = [
     {
         id: 1,
+        name: "Universitas Negeri Surabaya",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 1,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 2,
+        name: "Universitas Udayana",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 2,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 3,
+        name: "Universitas Padjadjaran",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 3,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 4,
         name: "Institut Teknologi Sepuluh Nopember",
         category: "NEGERI",
         status: "OFFLINE",
-        location: "Surabaya, Jawa Timur",
-        logo: "/images/universities/its.webp",
-        booth: 12,
-        description:
-            "Perguruan tinggi negeri berbasis teknologi dan sains.",
-        majors: [
-            "Teknik Informatika",
-            "Sistem Informasi",
-            "Teknik Elektro",
-            "Teknik Industri"
-        ],
-        clusters: [
-            "TECH"
-        ],
-        website: "https://www.its.ac.id"
+        location: "",
+        logo: "",
+        booth: 4,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
     },
-
     {
-        id: 2,
-        name: "Universitas Contoh Swasta",
-        category: "SWASTA",
-        status: "ONLINE",
-        location: "Jakarta",
-        logo: "/images/universities/universitas-contoh.webp",
-        description:
-            "Universitas peserta Expo FE 27 secara online.",
-        majors: [
-            "Manajemen",
-            "Akuntansi",
-            "Informatika"
-        ],
-        clusters: [
-            "BIZ",
-            "TECH"
-        ]
-    },
-
-    {
-        id: 3,
-        name: "Universitas Contoh Kedinasan",
-        category: "KEDINASAN",
+        id: 5,
+        name: "Universitas Airlangga",
+        category: "NEGERI",
         status: "OFFLINE",
-        location: "Malang",
-        logo: "/images/universities/kedinasan.webp",
-        booth: 14,
-        description:
-            "Perguruan tinggi kedinasan peserta Expo.",
-        majors: [
-            "Administrasi Publik",
-            "Manajemen"
-        ],
-        clusters: [
-            "SOC",
-            "BIZ"
-        ]
+        location: "",
+        logo: "",
+        booth: 5,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
     },
-
     {
-        id: 4,
-        name: "International University Example",
+        id: 6,
+        name: "UIN Sunan Ampel Surabaya",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 6,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 7,
+        name: "Politeknik Elektronika Negeri Surabaya",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 7,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 8,
+        name: "Politeknik Perkapalan Negeri Surabaya",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 8,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 9,
+        name: "Universitas Brawijaya",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 9,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 10,
+        name: "Universitas Negeri Malang",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 10,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 11,
+        name: "Politeknik Negeri Malang",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 11,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 12,
+        name: "UIN Maulana Malik Ibrahim Malang",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 12,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 13,
+        name: "Universitas Trunojoyo Madura",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 13,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 14,
+        name: "Universitas Wiraraja",
+        category: "SWASTA",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 14,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 15,
+        name: "STKIP PGRI Sumenep",
+        category: "SWASTA",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 15,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 16,
+        name: "Poltekkes Kemenkes Surabaya",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 16,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 17,
+        name: "Universitas Muhammadiyah Malang",
+        category: "SWASTA",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 17,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 18,
+        name: "Institut Seni Indonesia Yogyakarta",
+        category: "NEGERI",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 18,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 19,
+        name: "RUDN University",
         category: "LUAR NEGERI",
         status: "ONLINE",
-        location: "Singapore",
-        logo: "/images/universities/international.webp",
-        description:
-            "Universitas luar negeri peserta Expo.",
-        majors: [
-            "Computer Science",
-            "Business",
-            "Design"
-        ],
-        clusters: [
-            "TECH",
-            "BIZ",
-            "ART"
-        ]
+        location: "",
+        logo: "",
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 20,
+        name: "Universitas Nahdlatul Ulama Surabaya",
+        category: "SWASTA",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 20,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 21,
+        name: "Universitas Surabaya",
+        category: "SWASTA",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 21,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
+    },
+    {
+        id: 22,
+        name: "Institut Pemerintahan Dalam Negeri",
+        category: "KEDINASAN",
+        status: "OFFLINE",
+        location: "",
+        logo: "",
+        booth: 22,
+        description: "",
+        majors: [],
+        clusters: [],
+        website: ""
     }
 ];
-    
