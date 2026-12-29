@@ -1,0 +1,143 @@
+/* Khusus sprite pixel transparan di public/sprites/ */
+.pixel-sprite {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Bingkai kartu/modal pixel tegas tanpa blur */
+.pixel-box {
+  border: 3px solid var(--fe-ink);
+  border-radius: 0;
+  box-shadow: 4px 4px 0 var(--fe-ink);
+}
+
+.pixel-box-sm {
+  border: 2px solid var(--fe-ink);
+  border-radius: 0;
+  box-shadow: 3px 3px 0 var(--fe-ink);
+}
+
+/* Overlay modal datar biru-slate tanpa backdrop-blur (sesuai Figma) */
+.pixel-modal-backdrop {
+  background-color: rgba(109, 120, 166, 0.92);
+}
+
+/* Tombol pill bertangga pixel tajam (SVG 9-slice crispEdges, tanpa border-radius halus) */
+.pixel-btn {
+  --btn-fg: var(--fe-ink);
+
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0 0.5rem;
+  border-style: solid;
+  border-width: 12px;
+  border-color: transparent;
+  border-radius: 0;
+  background-color: transparent;
+  color: var(--btn-fg);
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: center;
+  cursor: pointer;
+  border-image-slice: 6 fill;
+  border-image-repeat: stretch;
+  border-image-source: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='17' viewBox='0 0 17 17' shape-rendering='crispEdges'%3E%3Crect x='6' y='0' width='5' height='17' fill='%23000'/%3E%3Crect x='4' y='1' width='9' height='15' fill='%23000'/%3E%3Crect x='3' y='2' width='11' height='13' fill='%23000'/%3E%3Crect x='2' y='3' width='13' height='11' fill='%23000'/%3E%3Crect x='1' y='4' width='15' height='9' fill='%23000'/%3E%3Crect x='0' y='6' width='17' height='5' fill='%23000'/%3E%3Crect x='6' y='1' width='5' height='1' fill='%23ffffff'/%3E%3Crect x='4' y='2' width='9' height='1' fill='%23ffffff'/%3E%3Crect x='3' y='3' width='11' height='1' fill='%23ffffff'/%3E%3Crect x='2' y='4' width='13' height='1' fill='%23ffffff'/%3E%3Crect x='2' y='12' width='13' height='1' fill='%23cbd5e1'/%3E%3Crect x='3' y='13' width='11' height='1' fill='%23cbd5e1'/%3E%3Crect x='4' y='14' width='9' height='1' fill='%23cbd5e1'/%3E%3Crect x='6' y='15' width='5' height='1' fill='%23cbd5e1'/%3E%3Crect x='6' y='2' width='5' height='13' fill='%23ffffff'/%3E%3Crect x='4' y='3' width='9' height='11' fill='%23ffffff'/%3E%3Crect x='3' y='4' width='11' height='9' fill='%23ffffff'/%3E%3Crect x='2' y='5' width='13' height='7' fill='%23ffffff'/%3E%3Crect x='1' y='6' width='15' height='5' fill='%23ffffff'/%3E%3C/svg%3E");
+  filter: drop-shadow(0 3px 0 #000000);
+  transition:
+    transform 80ms steps(2),
+    filter 80ms steps(2);
+}
+
+.pixel-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.06) drop-shadow(0 4px 0 #000000);
+}
+
+.pixel-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  filter: drop-shadow(0 0 0 #000000);
+}
+
+.pixel-btn:focus-visible {
+  outline: 3px solid var(--fe-yellow);
+  outline-offset: 2px;
+}
+
+.pixel-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+  transform: none;
+  filter: drop-shadow(0 2px 0 #000000);
+}
+
+/* Varian warna tombol persis hex Figma */
+.pixel-btn-green {
+  --btn-fg: #ffffff;
+  border-image-source: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='17' viewBox='0 0 17 17' shape-rendering='crispEdges'%3E%3Crect x='6' y='0' width='5' height='17' fill='%23000'/%3E%3Crect x='4' y='1' width='9' height='15' fill='%23000'/%3E%3Crect x='3' y='2' width='11' height='13' fill='%23000'/%3E%3Crect x='2' y='3' width='13' height='11' fill='%23000'/%3E%3Crect x='1' y='4' width='15' height='9' fill='%23000'/%3E%3Crect x='0' y='6' width='17' height='5' fill='%23000'/%3E%3Crect x='6' y='1' width='5' height='1' fill='%2328c24e'/%3E%3Crect x='4' y='2' width='9' height='1' fill='%2328c24e'/%3E%3Crect x='3' y='3' width='11' height='1' fill='%2328c24e'/%3E%3Crect x='2' y='4' width='13' height='1' fill='%2328c24e'/%3E%3Crect x='2' y='12' width='13' height='1' fill='%231e4f3f'/%3E%3Crect x='3' y='13' width='11' height='1' fill='%231e4f3f'/%3E%3Crect x='4' y='14' width='9' height='1' fill='%231e4f3f'/%3E%3Crect x='6' y='15' width='5' height='1' fill='%231e4f3f'/%3E%3Crect x='6' y='2' width='5' height='13' fill='%23277f4c'/%3E%3Crect x='4' y='3' width='9' height='11' fill='%23277f4c'/%3E%3Crect x='3' y='4' width='11' height='9' fill='%23277f4c'/%3E%3Crect x='2' y='5' width='13' height='7' fill='%23277f4c'/%3E%3Crect x='1' y='6' width='15' height='5' fill='%23277f4c'/%3E%3C/svg%3E");
+}
+
+.pixel-btn-yellow {
+  --btn-fg: #000000;
+  border-image-source: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='17' viewBox='0 0 17 17' shape-rendering='crispEdges'%3E%3Crect x='6' y='0' width='5' height='17' fill='%23000'/%3E%3Crect x='4' y='1' width='9' height='15' fill='%23000'/%3E%3Crect x='3' y='2' width='11' height='13' fill='%23000'/%3E%3Crect x='2' y='3' width='13' height='11' fill='%23000'/%3E%3Crect x='1' y='4' width='15' height='9' fill='%23000'/%3E%3Crect x='0' y='6' width='17' height='5' fill='%23000'/%3E%3Crect x='6' y='1' width='5' height='1' fill='%23ffe77a'/%3E%3Crect x='4' y='2' width='9' height='1' fill='%23ffe77a'/%3E%3Crect x='3' y='3' width='11' height='1' fill='%23ffe77a'/%3E%3Crect x='2' y='4' width='13' height='1' fill='%23ffe77a'/%3E%3Crect x='2' y='12' width='13' height='1' fill='%23ec6f36'/%3E%3Crect x='3' y='13' width='11' height='1' fill='%23ec6f36'/%3E%3Crect x='4' y='14' width='9' height='1' fill='%23ec6f36'/%3E%3Crect x='6' y='15' width='5' height='1' fill='%23ec6f36'/%3E%3Crect x='6' y='2' width='5' height='13' fill='%23f5cb43'/%3E%3Crect x='4' y='3' width='9' height='11' fill='%23f5cb43'/%3E%3Crect x='3' y='4' width='11' height='9' fill='%23f5cb43'/%3E%3Crect x='2' y='5' width='13' height='7' fill='%23f5cb43'/%3E%3Crect x='1' y='6' width='15' height='5' fill='%23f5cb43'/%3E%3C/svg%3E");
+}
+
+.pixel-btn-coral {
+  --btn-fg: #ffffff;
+  border-image-source: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='17' viewBox='0 0 17 17' shape-rendering='crispEdges'%3E%3Crect x='6' y='0' width='5' height='17' fill='%23000'/%3E%3Crect x='4' y='1' width='9' height='15' fill='%23000'/%3E%3Crect x='3' y='2' width='11' height='13' fill='%23000'/%3E%3Crect x='2' y='3' width='13' height='11' fill='%23000'/%3E%3Crect x='1' y='4' width='15' height='9' fill='%23000'/%3E%3Crect x='0' y='6' width='17' height='5' fill='%23000'/%3E%3Crect x='6' y='1' width='5' height='1' fill='%23f4b48e'/%3E%3Crect x='4' y='2' width='9' height='1' fill='%23f4b48e'/%3E%3Crect x='3' y='3' width='11' height='1' fill='%23f4b48e'/%3E%3Crect x='2' y='4' width='13' height='1' fill='%23f4b48e'/%3E%3Crect x='2' y='12' width='13' height='1' fill='%23a54a49'/%3E%3Crect x='3' y='13' width='11' height='1' fill='%23a54a49'/%3E%3Crect x='4' y='14' width='9' height='1' fill='%23a54a49'/%3E%3Crect x='6' y='15' width='5' height='1' fill='%23a54a49'/%3E%3Crect x='6' y='2' width='5' height='13' fill='%23d97679'/%3E%3Crect x='4' y='3' width='9' height='11' fill='%23d97679'/%3E%3Crect x='3' y='4' width='11' height='9' fill='%23d97679'/%3E%3Crect x='2' y='5' width='13' height='7' fill='%23d97679'/%3E%3Crect x='1' y='6' width='15' height='5' fill='%23d97679'/%3E%3C/svg%3E");
+}
+
+.pixel-btn-blue {
+  --btn-fg: #ffffff;
+  border-image-source: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='17' height='17' viewBox='0 0 17 17' shape-rendering='crispEdges'%3E%3Crect x='6' y='0' width='5' height='17' fill='%23000'/%3E%3Crect x='4' y='1' width='9' height='15' fill='%23000'/%3E%3Crect x='3' y='2' width='11' height='13' fill='%23000'/%3E%3Crect x='2' y='3' width='13' height='11' fill='%23000'/%3E%3Crect x='1' y='4' width='15' height='9' fill='%23000'/%3E%3Crect x='0' y='6' width='17' height='5' fill='%23000'/%3E%3Crect x='6' y='1' width='5' height='1' fill='%237aa3ff'/%3E%3Crect x='4' y='2' width='9' height='1' fill='%237aa3ff'/%3E%3Crect x='3' y='3' width='11' height='1' fill='%237aa3ff'/%3E%3Crect x='2' y='4' width='13' height='1' fill='%237aa3ff'/%3E%3Crect x='2' y='12' width='13' height='1' fill='%232e4ea6'/%3E%3Crect x='3' y='13' width='11' height='1' fill='%232e4ea6'/%3E%3Crect x='4' y='14' width='9' height='1' fill='%232e4ea6'/%3E%3Crect x='6' y='15' width='5' height='1' fill='%232e4ea6'/%3E%3Crect x='6' y='2' width='5' height='13' fill='%234f78d6'/%3E%3Crect x='4' y='3' width='9' height='11' fill='%234f78d6'/%3E%3Crect x='3' y='4' width='11' height='9' fill='%234f78d6'/%3E%3Crect x='2' y='5' width='13' height='7' fill='%234f78d6'/%3E%3Crect x='1' y='6' width='15' height='5' fill='%234f78d6'/%3E%3C/svg%3E");
+}
+
+/* Outline hitam tegas buat judul FOKUS EXPO 2027 di atas langit biru */
+.pixel-title-outline {
+  color: #f5cb43;
+  text-shadow:
+    -3px -3px 0 var(--fe-ink),
+    3px -3px 0 var(--fe-ink),
+    -3px 3px 0 var(--fe-ink),
+    3px 3px 0 var(--fe-ink),
+    -3px 0 0 var(--fe-ink),
+    3px 0 0 var(--fe-ink),
+    0 -3px 0 var(--fe-ink),
+    0 3px 0 var(--fe-ink),
+    0 6px 0 var(--fe-ink);
+}
+
+/* Pemisah garis putus-putus buat daftar kampus, rundown, & modal */
+.pixel-divider {
+  border: 0;
+  border-top: 2px dashed var(--fe-ink);
+}
+
+/* Ground strip pixel (rumput + tanah bata) */
+.pixel-ground-strip {
+  position: relative;
+  height: 52px;
+  width: 100%;
+  border-top: 4px solid #000000;
+  background-color: var(--fe-dirt);
+  background-image:
+    linear-gradient(to bottom, var(--fe-grass) 0px, var(--fe-grass) 12px, var(--fe-grass-olive) 12px, var(--fe-grass-olive) 18px, #000000 18px, #000000 22px, transparent 22px),
+    repeating-linear-gradient(to right, var(--fe-dirt) 0px, var(--fe-dirt) 36px, var(--fe-dirt-dark) 36px, var(--fe-dirt-dark) 40px);
+}
+
+/* Horizontal filter chip mobile tanpa scrollbar jelek */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
