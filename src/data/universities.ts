@@ -145,57 +145,415 @@ export const universities: University[] = [
 
         website: "https://www.unesa.ac.id"
     },
+    
     {
         id: 2,
         name: "Universitas Udayana",
         category: "NEGERI",
         status: "OFFLINE",
-        location: "",
-        logo: "",
+        location: "Badung, Bali",
+        logo: "/images/universities/unud.webp",
         booth: 2,
-        description: "",
-        majors: [],
-        clusters: [],
-        website: ""
+        description:
+            "Universitas Udayana merupakan perguruan tinggi negeri di Bali yang menyelenggarakan pendidikan dalam berbagai bidang, meliputi teknologi, kesehatan, ekonomi, ilmu sosial, seni, dan sains.",
+
+        majors: [
+            // ==========================================
+            // TECH - Technology & Computing
+            // ==========================================
+            "Informatika",
+            "Teknologi Informasi",
+            "Teknik Elektro",
+            "Teknik Industri",
+            "Teknik Sipil",
+            "Teknik Mesin",
+            "Teknik Lingkungan",
+
+            // ==========================================
+            // HEALTH - Medical & Health
+            // ==========================================
+            "Kedokteran",
+            "Kedokteran Gigi",
+            "Pendidikan Dokter Hewan",
+            "Keperawatan",
+            "Kesehatan Masyarakat",
+            "Fisioterapi",
+            "Farmasi",
+            "Fisiologi Olahraga",
+
+            // ==========================================
+            // BIZ - Business & Economics
+            // ==========================================
+            "Akuntansi",
+            "Ekonomi",
+            "Manajemen",
+            "Agribisnis",
+            "Pariwisata",
+            "Industri Perjalanan Wisata",
+
+            // ==========================================
+            // SOC - Social Sciences
+            // ==========================================
+            "Antropologi Budaya",
+            "Arkeologi",
+            "Ilmu Sejarah",
+            "Ilmu Hukum",
+            "Administrasi Publik",
+            "Hubungan Internasional",
+            "Ilmu Komunikasi",
+            "Ilmu Politik",
+            "Sosiologi",
+            "Psikologi",
+            "Perpustakaan dan Sains Informasi",
+
+            // ==========================================
+            // ART - Arts & Design
+            // ==========================================
+            "Sastra Bali",
+            "Sastra Indonesia",
+            "Sastra Inggris",
+            "Sastra Jawa Kuno",
+            "Sastra Jepang",
+            "Arsitektur",
+
+            // ==========================================
+            // SCIENCE - Pure & Natural Sciences
+            // ==========================================
+            "Biologi",
+            "Fisika",
+            "Kimia",
+            "Matematika",
+            "Agroekoteknologi",
+            "Ilmu Kelautan",
+            "Manajemen Sumber Daya Perairan",
+            "Akuakultur",
+            "Peternakan",
+            "Teknologi Pangan",
+            "Teknik Pertanian dan Biosistem",
+            "Teknologi Industri Pertanian",
+
+            // ==========================================
+            // BELUM DIPETAKAN
+            // ==========================================
+            "Arsitektur Lanskap"
+        ],
+
+        clusters: [
+            "TECH",
+            "HEALTH",
+            "BIZ",
+            "SOC",
+            "ART",
+            "SCIENCE"
+        ],
+
+        website: "https://www.unud.ac.id"
     },
     {
         id: 3,
         name: "Universitas Padjadjaran",
         category: "NEGERI",
         status: "OFFLINE",
-        location: "",
-        logo: "",
+        location: "Jatinangor, Sumedang, Jawa Barat",
+        logo: "/images/universities/unpad.webp",
         booth: 3,
-        description: "",
-        majors: [],
-        clusters: [],
-        website: ""
+        description:
+            "Universitas Padjadjaran merupakan perguruan tinggi negeri di Jawa Barat yang menyelenggarakan pendidikan dalam berbagai bidang, meliputi teknologi, kesehatan, ekonomi, ilmu sosial, seni, dan sains.",
+
+        majors: [
+            // ==========================================
+            // TECH - Technology & Computing
+            // ==========================================
+            "Teknik Informatika",
+            "Teknik Elektro",
+            "Teknik Pertanian",
+            "Teknik Geologi",
+
+            // ==========================================
+            // HEALTH - Medical & Health
+            // ==========================================
+            "Kedokteran",
+            "Kedokteran Hewan",
+            "Kedokteran Gigi",
+            "Keperawatan",
+            "Farmasi",
+
+            // ==========================================
+            // BIZ - Business & Economics
+            // ==========================================
+            "Akuntansi",
+            "Manajemen",
+            "Ekonomi Islam",
+            "Bisnis Digital",
+            "Ilmu Ekonomi",
+            "Agribisnis",
+            "Administrasi Bisnis",
+            "Administrasi Bisnis Kampus Pangandaran",
+
+            // ==========================================
+            // SOC - Social Sciences
+            // ==========================================
+            "Hukum",
+            "Administrasi Publik",
+            "Hubungan Internasional",
+            "Kesejahteraan Sosial",
+            "Ilmu Pemerintahan",
+            "Antropologi",
+            "Sosiologi",
+            "Ilmu Politik",
+            "Psikologi",
+            "Perpustakaan dan Sains Informasi",
+            "Sejarah",
+            "Ilmu Komunikasi",
+            "Ilmu Komunikasi Kampus Pangandaran",
+            "Hubungan Masyarakat",
+            "Manajemen Komunikasi",
+            "Jurnalistik",
+
+            // ==========================================
+            // ART - Arts & Design
+            // ==========================================
+            "Sastra Indonesia",
+            "Sastra Sunda",
+            "Sastra Inggris",
+            "Sastra Perancis",
+            "Sastra Jepang",
+            "Sastra Rusia",
+            "Sastra Jerman",
+            "Sastra Arab",
+            "Televisi dan Film",
+
+            // ==========================================
+            // SCIENCE - Pure & Natural Sciences
+            // ==========================================
+            "Matematika",
+            "Kimia",
+            "Fisika",
+            "Biologi",
+            "Statistika",
+            "Geofisika",
+            "Ilmu Aktuaria",
+            "Agroteknologi",
+            "Peternakan",
+            "Peternakan Kampus Pangandaran",
+            "Perikanan",
+            "Ilmu Kelautan",
+            "Perikanan Laut Tropis",
+            "Teknologi Pangan",
+
+            // ==========================================
+            // BELUM DIPETAKAN
+            // ==========================================
+            "Rekayasa Kosmetik",
+        ],
+
+        clusters: [
+            "TECH",
+            "HEALTH",
+            "BIZ",
+            "SOC",
+            "ART",
+            "SCIENCE"
+        ],
+
+        website: "https://www.unpad.ac.id"
     },
     {
         id: 4,
         name: "Institut Teknologi Sepuluh Nopember",
         category: "NEGERI",
         status: "OFFLINE",
-        location: "",
-        logo: "",
+        location: "Sukolilo, Surabaya, Jawa Timur",
+        logo: "/images/universities/its.webp",
         booth: 4,
-        description: "",
-        majors: [],
-        clusters: [],
-        website: ""
+        description:
+            "Institut Teknologi Sepuluh Nopember merupakan perguruan tinggi negeri di Surabaya yang berfokus pada pengembangan teknologi, rekayasa, sains, desain, bisnis, dan ilmu sosial.",
+
+        majors: [
+            // ==========================================
+            // TECH - Technology & Computing
+            // ==========================================
+            "Teknik Mesin",
+            "Rekayasa Keselamatan Proses",
+            "Teknik Kimia",
+            "Teknik Pangan",
+            "Teknik Fisika",
+            "Teknik Industri",
+            "Teknik Material",
+            "Teknik Sipil",
+            "Teknik Lingkungan",
+            "Teknik Geomatika",
+            "Perencanaan Wilayah dan Kota",
+            "Teknik Geofisika",
+            "Teknik Pertambangan",
+            "Teknik Perkapalan",
+            "Teknik Sistem Perkapalan",
+            "Teknik Kelautan",
+            "Teknik Lepas Pantai",
+            "Teknik Transportasi Laut",
+            "Teknik Elektro",
+            "Teknik Informatika",
+            "Rekayasa Perangkat Lunak",
+            "Rekayasa Kecerdasan Artifisial",
+            "Sistem Informasi",
+            "Inovasi Digital",
+            "Teknik Komputer",
+            "Teknologi Informasi",
+            "Teknik Telekomunikasi",
+
+            // ==========================================
+            // HEALTH - Medical & Health
+            // ==========================================
+            "Teknik Biomedik",
+            "Teknologi Kedokteran",
+            "Kedokteran",
+
+            // ==========================================
+            // BIZ - Business & Economics
+            // ==========================================
+            "Manajemen Bisnis",
+            "Bisnis Digital",
+
+            // ==========================================
+            // SOC - Social Sciences
+            // ==========================================
+            "Studi Pembangunan",
+            "Sains Komunikasi",
+
+            // ==========================================
+            // ART - Arts & Design
+            // ==========================================
+            "Arsitektur",
+            "Desain Produk",
+            "Desain Interior",
+            "Desain Komunikasi Visual",
+
+            // ==========================================
+            // SCIENCE - Pure & Natural Sciences
+            // ==========================================
+            "Fisika",
+            "Matematika",
+            "Statistika",
+            "Sains Data",
+            "Kimia",
+            "Sains Analitik dan Instrumentasi Kimia",
+            "Biologi",
+            "Bioteknologi",
+            "Sains Aktuaria",
+
+            // ==========================================
+            // BELUM DIPETAKAN
+            // ==========================================
+            // Belum ada prodi yang perlu dipisahkan.
+        ],
+
+        clusters: [
+            "TECH",
+            "HEALTH",
+            "BIZ",
+            "SOC",
+            "ART",
+            "SCIENCE"
+        ],
+
+        website: "https://www.its.ac.id"
     },
     {
         id: 5,
         name: "Universitas Airlangga",
         category: "NEGERI",
         status: "OFFLINE",
-        location: "",
-        logo: "",
+        location: "Surabaya dan Banyuwangi, Jawa Timur",
+        logo: "/images/universities/unair.webp",
         booth: 5,
-        description: "",
-        majors: [],
-        clusters: [],
-        website: ""
+        description:
+            "Universitas Airlangga merupakan perguruan tinggi negeri di Jawa Timur yang menyelenggarakan pendidikan dalam berbagai bidang, meliputi kesehatan, teknologi, ekonomi, ilmu sosial, humaniora, dan sains.",
+
+        majors: [
+            // ==========================================
+            // TECH - Technology & Computing
+            // ==========================================
+            "Sistem Informasi",
+            "Teknik Lingkungan",
+            "Teknik Biomedis",
+            "Teknik Industri",
+            "Teknik Elektro",
+            "Rekayasa Nanoteknologi",
+            "Teknik Robotika dan Kecerdasan Buatan",
+            "Teknologi Sains Data",
+
+            // ==========================================
+            // HEALTH - Medical & Health
+            // ==========================================
+            "Kebidanan",
+            "Kedokteran",
+            "Kedokteran Gigi",
+            "Farmasi",
+            "Kedokteran Hewan",
+            "Kesehatan Masyarakat",
+            "Gizi",
+            "Keperawatan",
+            "Kedokteran Hewan (FIKKIA Banyuwangi)",
+            "Kesehatan Masyarakat (FIKKIA Banyuwangi)",
+            "Kedokteran (FIKKIA Banyuwangi)",
+
+            // ==========================================
+            // BIZ - Business & Economics
+            // ==========================================
+            "Akuntansi",
+            "Manajemen",
+            "Ilmu Ekonomi",
+            "Ekonomi Islam",
+
+            // ==========================================
+            // SOC - Social Sciences
+            // ==========================================
+            "Ilmu Hukum",
+            "Administrasi Publik",
+            "Ilmu Hubungan Internasional",
+            "Ilmu Politik",
+            "Sosiologi",
+            "Ilmu Komunikasi",
+            "Ilmu Informasi dan Perpustakaan",
+            "Antropologi",
+            "Psikologi",
+
+            // ==========================================
+            // ART - Arts & Design
+            // ==========================================
+            "Bahasa dan Sastra Indonesia",
+            "Bahasa dan Sastra Inggris",
+            "Bahasa dan Sastra Jepang",
+            "Ilmu Sejarah",
+
+            // ==========================================
+            // SCIENCE - Pure & Natural Sciences
+            // ==========================================
+            "Matematika",
+            "Statistika",
+            "Kimia",
+            "Biologi",
+            "Fisika",
+            "Akuakultur",
+            "Teknologi Hasil Perikanan",
+            "Akuakultur (FIKKIA Banyuwangi)",
+
+            // ==========================================
+            // BELUM DIPETAKAN
+            // ==========================================
+            // Belum ada prodi yang perlu dipisahkan.
+        ],
+
+        clusters: [
+            "TECH",
+            "HEALTH",
+            "BIZ",
+            "SOC",
+            "ART",
+            "SCIENCE"
+        ],
+
+        website: "https://unair.ac.id"
     },
     {
         id: 6,
