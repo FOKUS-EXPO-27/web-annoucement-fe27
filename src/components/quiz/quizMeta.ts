@@ -38,9 +38,15 @@ export const CLUSTER_META: Record<Cluster, ClusterMeta> = {
     color: "#f4b48e",
     textColor: "#000000",
   },
+  SCIENCE: {
+    code: "SCIENCE",
+    label: "Pure & Natural Sciences",
+    color: "#8bc5a5",
+    textColor: "#000000",
+},
 };
 
-export const CLUSTER_LIST: Cluster[] = ["TECH", "HEALTH", "BIZ", "SOC", "ART"];
+export const CLUSTER_LIST: Cluster[] = ["TECH", "HEALTH", "BIZ", "SOC", "ART", "SCIENCE"];
 
 export function getClusterMeta(legacyCluster: string): ClusterMeta {
   if (legacyCluster in CLUSTER_META) {

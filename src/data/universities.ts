@@ -1,18 +1,149 @@
 import type { University } from "../types/fe27";
 
 export const universities: University[] = [
+  
+    
     {
         id: 1,
         name: "Universitas Negeri Surabaya",
         category: "NEGERI",
         status: "OFFLINE",
-        location: "",
-        logo: "",
-        booth: 1,
-        description: "",
-        majors: [],
-        clusters: [],
-        website: ""
+        location: "Surabaya, Jawa Timur",
+        logo: "/images/universities/unesa.webp",
+        booth: 4,
+        description:
+            "Universitas Negeri Surabaya (UNESA) merupakan perguruan tinggi negeri yang menyelenggarakan pendidikan di berbagai bidang, mulai dari teknologi, kesehatan, ekonomi, pendidikan, hingga seni dan sosial.",
+
+        majors: [
+            // ==========================================
+            // TECH - Technology & Computing
+            // ==========================================
+            "Kecerdasan Artifisial",
+            "Pendidikan Teknik Bangunan",
+            "Pendidikan Teknik Elektro",
+            "Pendidikan Teknik Mesin",
+            "Pendidikan Teknologi Informasi",
+            "Pendidikan Vokasional Teknologi Otomotif",
+            "Perencanaan Wilayah dan Kota",
+            "Sains Data",
+            "Sistem Informasi",
+            "Teknik Elektro",
+            "Teknik Informatika",
+            "Teknik Mesin",
+            "Teknik Metalurgi",
+            "Teknik Pertambangan",
+            "Teknik Sipil",
+            "Informatika (PSDKU Magetan)",
+
+            // ==========================================
+            // HEALTH - Medical & Health
+            // ==========================================
+            "Fisioterapi",
+            "Gizi",
+            "Ilmu Keolahragaan",
+            "Kebidanan",
+            "Kedokteran",
+            "Kedokteran Gigi",
+            "Keperawatan",
+            "Manajemen Olahraga",
+            "Masase",
+            "Pendidikan Jasmani, Kesehatan, dan Rekreasi",
+            "Pendidikan Kepelatihan Olahraga",
+
+            // ==========================================
+            // BIZ - Business & Economics
+            // ==========================================
+            "Akuntansi",
+            "Agribisnis Digital",
+            "Bisnis Digital",
+            "Ekonomi",
+            "Ekonomi Islam",
+            "Manajemen",
+            "Pendidikan Administrasi Perkantoran",
+            "Pendidikan Akuntansi",
+            "Pendidikan Bisnis",
+            "Pendidikan Ekonomi",
+            "Pariwisata",
+
+            // ==========================================
+            // SOC - Social Sciences
+            // ==========================================
+            "Bimbingan dan Konseling",
+            "Hubungan Internasional",
+            "Ilmu Administrasi Negara",
+            "Ilmu Hukum",
+            "Ilmu Komunikasi",
+            "Ilmu Politik",
+            "Manajemen Pendidikan",
+            "Pendidikan Bahasa dan Sastra Indonesia",
+            "Pendidikan Bahasa dan Sastra Jawa",
+            "Pendidikan Bahasa Inggris",
+            "Pendidikan Bahasa Jepang",
+            "Pendidikan Bahasa Jerman",
+            "Pendidikan Bahasa Mandarin",
+            "Pendidikan Geografi",
+            "Pendidikan Guru Pendidikan Anak Usia Dini",
+            "Pendidikan Guru Sekolah Dasar",
+            "Pendidikan IPS",
+            "Pendidikan Luar Biasa",
+            "Pendidikan Luar Sekolah",
+            "Pendidikan Pancasila dan Kewarganegaraan",
+            "Pendidikan Sejarah",
+            "Psikologi",
+            "Sains Informasi Geografi",
+            "Sastra Indonesia",
+            "Sastra Inggris",
+            "Sastra Jerman",
+            "Sosiologi",
+            "Teknologi Pendidikan",
+            "Pendidikan Bahasa dan Sastra Indonesia (PSDKU Magetan)",
+            "Pendidikan Guru Pendidikan Anak Usia Dini (PSDKU Magetan)",
+            "Pendidikan Guru Sekolah Dasar (PSDKU Magetan)",
+
+            // ==========================================
+            // ART - Arts & Design
+            // ==========================================
+            "Desain Komunikasi Visual",
+            "Film dan Animasi",
+            "Musik",
+            "Pendidikan Seni Drama, Tari, dan Musik",
+            "Pendidikan Seni Rupa",
+            "Pendidikan Seni Tari",
+            "Pendidikan Tata Boga",
+            "Pendidikan Tata Busana",
+            "Pendidikan Tata Rias",
+            "Seni Rupa Murni",
+
+            // ==========================================
+            // SCIENCE - Pure & Natural Sciences
+            // ==========================================
+            "Biologi",
+            "Fisika",
+            "Geofisika",
+            "Kimia",
+            "Matematika",
+            "Pendidikan Biologi",
+            "Pendidikan Fisika",
+            "Pendidikan Ilmu Pengetahuan Alam",
+            "Pendidikan Kimia",
+            "Pendidikan Matematika",
+            "Sains Aktuaria",
+            "Akuakultur",
+            "Biosains Hewan",
+            "Bioteknologi",
+            "Teknologi Pangan dan Hasil Pertanian"
+        ],
+
+        clusters: [
+            "TECH",
+            "HEALTH",
+            "BIZ",
+            "SOC",
+            "ART",
+            "SCIENCE"
+        ],
+
+        website: "https://www.unesa.ac.id"
     },
     {
         id: 2,
