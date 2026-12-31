@@ -557,16 +557,103 @@ export const universities: University[] = [
     },
     {
         id: 6,
-        name: "UIN Sunan Ampel Surabaya",
+        name: "Universitas Islam Negeri Sunan Ampel Surabaya",
         category: "NEGERI",
         status: "OFFLINE",
-        location: "",
-        logo: "",
+        location: "Surabaya, Jawa Timur",
+        logo: "/images/universities/uinsa.webp",
         booth: 6,
-        description: "",
-        majors: [],
-        clusters: [],
-        website: ""
+        description:
+            "Universitas Islam Negeri Sunan Ampel Surabaya merupakan perguruan tinggi negeri yang mengembangkan pendidikan dalam berbagai bidang, meliputi teknologi, kesehatan, ekonomi, ilmu sosial, humaniora, sains, dan keislaman.",
+
+        majors: [
+            // ==========================================
+            // TECH - Technology & Computing
+            // ==========================================
+            "Sistem Informasi",
+            "Teknik Sipil",
+            "Teknik Lingkungan",
+
+            // ==========================================
+            // HEALTH - Medical & Health
+            // ==========================================
+            "Kedokteran",
+            "Gizi",
+
+            // ==========================================
+            // BIZ - Business & Economics
+            // ==========================================
+            "Manajemen",
+            "Akuntansi",
+            "Ekonomi Syariah",
+            "Ilmu Ekonomi",
+            "Manajemen Zakat dan Wakaf",
+
+            // ==========================================
+            // SOC - Social Sciences
+            // ==========================================
+            "Ilmu Komunikasi",
+            "Komunikasi dan Penyiaran Islam",
+            "Pengembangan Masyarakat Islam",
+            "Bimbingan dan Konseling Islam",
+            "Manajemen Dakwah",
+            "Ilmu Politik",
+            "Hubungan Internasional",
+            "Sosiologi",
+            "Psikologi",
+            "Ilmu Hukum",
+            "Hukum Keluarga Islam",
+            "Hukum Ekonomi Syariah",
+            "Hukum Tata Negara",
+            "Hukum Pidana Islam",
+            "Perbandingan Madzhab",
+
+            // ==========================================
+            // ART - Arts & Design
+            // ==========================================
+            "Bahasa dan Sastra Arab",
+            "Sastra Inggris",
+            "Sastra Indonesia",
+            "Sejarah Peradaban Islam",
+            "Arsitektur",
+
+            // ==========================================
+            // SCIENCE - Pure & Natural Sciences
+            // ==========================================
+            "Matematika",
+            "Pendidikan Matematika",
+            "Pendidikan IPA",
+            "Biologi",
+            "Ilmu Kelautan",
+
+            // ==========================================
+            // BELUM DIPETAKAN
+            // ==========================================
+            "Studi Agama-Agama",
+            "Aqidah dan Filsafat Islam",
+            "Ilmu Hadis",
+            "Ilmu Al-Qur'an dan Tafsir",
+            "Pemikiran Politik Islam",
+            "Tasawuf dan Psikoterapi",
+            "Ilmu Falak",
+            "Pendidikan Agama Islam",
+            "Pendidikan Bahasa Arab",
+            "Pendidikan Bahasa Inggris",
+            "Manajemen Pendidikan Islam",
+            "Pendidikan Guru Madrasah Ibtidaiyah",
+            "Pendidikan Islam Anak Usia Dini",
+        ],
+
+        clusters: [
+            "TECH",
+            "HEALTH",
+            "BIZ",
+            "SOC",
+            "ART",
+            "SCIENCE"
+        ],
+
+        website: "https://uinsa.ac.id"
     },
     {
         id: 7,
