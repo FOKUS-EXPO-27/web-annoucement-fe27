@@ -90,7 +90,9 @@ export type Cluster =
     | "BIZ"
     | "SOC"
     | "ART"
-    | "SCIENCE";
+    | "SCIENCE"
+    | "RELIGION"
+    | "VOCATIONAL";
 
 
 
