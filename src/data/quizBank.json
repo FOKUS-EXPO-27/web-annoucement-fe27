@@ -204,7 +204,7 @@
   {
    "id": "SCI",
    "name": "Sains & Matematika",
-   "legacyCluster": "TECH",
+   "legacyCluster": "SCIENCE",
    "majors": [
     {
      "id": "matematika",
@@ -339,7 +339,7 @@
   {
    "id": "EDU",
    "name": "Pendidikan & Bahasa",
-   "legacyCluster": "SOC",
+   "legacyCluster": "SCIENCE",
    "majors": [
     {
      "id": "pend-inggris",
@@ -464,7 +464,93 @@
      "reason": "merancang sistem transportasi yang lancar"
     }
    ]
-  }
+  },
+  {
+  "id": "REL",
+  "name": "Agama & Filsafat",
+  "legacyCluster": "RELIGION",
+  "majors": [
+    {
+      "id": "studi-agama",
+      "name": "Studi Agama-Agama",
+      "nameEn": "Religious Studies",
+      "reason": "memahami berbagai agama, kepercayaan, dan kehidupan beragama"
+    },
+    {
+      "id": "ilmu-quran",
+      "name": "Ilmu Al-Qur'an dan Tafsir",
+      "nameEn": "Quranic Studies",
+      "reason": "mengkaji dan memahami isi serta penafsiran Al-Qur'an"
+    },
+    {
+      "id": "ilmu-hadis",
+      "name": "Ilmu Hadis",
+      "nameEn": "Hadith Studies",
+      "reason": "mempelajari hadis dan metodologi keilmuannya"
+    },
+    {
+      "id": "pendidikan-agama",
+      "name": "Pendidikan Agama",
+      "nameEn": "Religious Education",
+      "reason": "mengembangkan pembelajaran dan pendidikan keagamaan"
+    },
+    {
+      "id": "hukum-islam",
+      "name": "Hukum Keluarga Islam",
+      "nameEn": "Islamic Family Law",
+      "reason": "mengkaji aturan dan persoalan hukum keluarga dalam Islam"
+    },
+    {
+      "id": "filsafat",
+      "name": "Filsafat",
+      "nameEn": "Philosophy",
+      "reason": "mempertanyakan pemikiran, nilai, etika, dan hakikat kehidupan"
+    }
+  ]
+},
+{
+  "id": "VOC",
+  "name": "Vokasi & Pendidikan Terapan",
+  "legacyCluster": "VOCATIONAL",
+  "majors": [
+    {
+      "id": "teknologi-rekayasa",
+      "name": "Teknologi Rekayasa",
+      "nameEn": "Engineering Technology",
+      "reason": "menerapkan teknologi dan keterampilan rekayasa"
+    },
+    {
+      "id": "trpl",
+      "name": "Teknologi Rekayasa Perangkat Lunak",
+      "nameEn": "Applied Software Engineering",
+      "reason": "membangun dan mengembangkan perangkat lunak secara praktis"
+    },
+    {
+      "id": "akuntansi-terapan",
+      "name": "Akuntansi Terapan",
+      "nameEn": "Applied Accounting",
+      "reason": "menerapkan prinsip akuntansi dalam kegiatan bisnis"
+    },
+    {
+      "id": "manajemen-bisnis",
+      "name": "Manajemen Bisnis",
+      "nameEn": "Business Management",
+      "reason": "mengelola operasional dan kegiatan bisnis"
+    },
+    {
+      "id": "teknologi-laboratorium",
+      "name": "Teknologi Laboratorium Medis",
+      "nameEn": "Medical Laboratory Technology",
+      "reason": "melakukan pemeriksaan dan analisis sampel laboratorium"
+    },
+    {
+      "id": "perhotelan",
+      "name": "Perhotelan",
+      "nameEn": "Hospitality Management",
+      "reason": "mengelola layanan dan operasional industri perhotelan"
+    }
+  ]
+}
  ],
  "stage1": [
   {
@@ -586,7 +672,31 @@
    "categoryId": "MAR",
    "type": "bakat",
    "text": "Aku gampang membayangkan rute, arah, dan pergerakan kendaraan."
-  }
+  },
+  {
+  "id": "s1-REL-1",
+  "categoryId": "REL",
+  "type": "minat",
+  "text": "Aku tertarik mempelajari agama, nilai kehidupan, etika, dan pemikiran manusia."
+},
+{
+  "id": "s1-VOC-1",
+  "categoryId": "VOC",
+  "type": "minat",
+  "text": "Aku tertarik mempelajari keterampilan yang bisa langsung diterapkan dalam dunia kerja."
+},
+{
+  "id": "s1-REL-2",
+  "categoryId": "REL",
+  "type": "bakat",
+  "text": "Aku senang membaca, memahami suatu ajaran, dan berdiskusi tentang nilai atau persoalan kehidupan."
+},
+{
+  "id": "s1-VOC-2",
+  "categoryId": "VOC",
+  "type": "bakat",
+  "text": "Aku senang belajar melalui praktik, membuat sesuatu, dan menyelesaikan masalah secara langsung."
+}
  ],
  "stage2": {
   "MED": [
@@ -1592,6 +1702,94 @@
      }
     ]
    }
-  ]
+  ],
+  "REL": [
+  {
+    "id": "s2-REL-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Topik apa yang paling ingin kamu pelajari?",
+    "options": [
+      { "majorId": "studi-agama", "text": "Mempelajari berbagai agama dan kepercayaan" },
+      { "majorId": "ilmu-quran", "text": "Memahami isi dan penafsiran Al-Qur'an" },
+      { "majorId": "ilmu-hadis", "text": "Mempelajari hadis dan sejarah periwayatannya" },
+      { "majorId": "pendidikan-agama", "text": "Mengembangkan pendidikan dan pembelajaran agama" },
+      { "majorId": "hukum-islam", "text": "Mempelajari hukum keluarga dan persoalan keislaman" },
+      { "majorId": "filsafat", "text": "Mengkaji etika, logika, dan pemikiran manusia" }
+    ]
+  },
+  {
+    "id": "s2-REL-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Kemampuan apa yang paling menggambarkan dirimu?",
+    "options": [
+      { "majorId": "studi-agama", "text": "Memahami perbedaan pandangan dan kepercayaan" },
+      { "majorId": "ilmu-quran", "text": "Menganalisis teks dan memahami makna bacaan" },
+      { "majorId": "ilmu-hadis", "text": "Meneliti sumber dan keaslian suatu informasi" },
+      { "majorId": "pendidikan-agama", "text": "Menjelaskan suatu materi kepada orang lain" },
+      { "majorId": "hukum-islam", "text": "Menganalisis persoalan berdasarkan aturan" },
+      { "majorId": "filsafat", "text": "Berpikir kritis dan menyusun argumen logis" }
+    ]
+  },
+  {
+    "id": "s2-REL-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Aktivitas apa yang paling ingin kamu lakukan?",
+    "options": [
+      { "majorId": "studi-agama", "text": "Diskusi mengenai keberagaman agama dan budaya" },
+      { "majorId": "ilmu-quran", "text": "Mengkaji dan membandingkan penafsiran ayat" },
+      { "majorId": "ilmu-hadis", "text": "Menelusuri sumber dan memahami riwayat hadis" },
+      { "majorId": "pendidikan-agama", "text": "Mengajar dan membuat media pembelajaran agama" },
+      { "majorId": "hukum-islam", "text": "Menganalisis studi kasus hukum keluarga" },
+      { "majorId": "filsafat", "text": "Berdiskusi tentang etika dan persoalan filosofis" }
+    ]
+  }
+],
+"VOC": [
+  {
+    "id": "s2-VOC-minat",
+    "type": "minat",
+    "weight": 3,
+    "text": "Bidang praktik apa yang paling menarik buatmu?",
+    "options": [
+      { "majorId": "teknologi-rekayasa", "text": "Merancang dan mengembangkan teknologi" },
+      { "majorId": "trpl", "text": "Membuat aplikasi dan perangkat lunak" },
+      { "majorId": "akuntansi-terapan", "text": "Mengelola pencatatan dan laporan keuangan" },
+      { "majorId": "manajemen-bisnis", "text": "Mengelola kegiatan operasional bisnis" },
+      { "majorId": "teknologi-laboratorium", "text": "Melakukan pemeriksaan sampel di laboratorium" },
+      { "majorId": "perhotelan", "text": "Mengelola layanan dan operasional hotel" }
+    ]
+  },
+  {
+    "id": "s2-VOC-bakat",
+    "type": "bakat",
+    "weight": 2,
+    "text": "Kemampuan praktis apa yang paling kamu sukai?",
+    "options": [
+      { "majorId": "teknologi-rekayasa", "text": "Mengoperasikan dan memperbaiki peralatan" },
+      { "majorId": "trpl", "text": "Menyusun logika dan membuat program" },
+      { "majorId": "akuntansi-terapan", "text": "Mengolah angka dan memeriksa laporan" },
+      { "majorId": "manajemen-bisnis", "text": "Mengatur pekerjaan dan berkoordinasi" },
+      { "majorId": "teknologi-laboratorium", "text": "Bekerja teliti dengan alat dan sampel" },
+      { "majorId": "perhotelan", "text": "Berkomunikasi dan memberikan pelayanan" }
+    ]
+  },
+  {
+    "id": "s2-VOC-gaya",
+    "type": "gaya",
+    "weight": 1,
+    "text": "Kegiatan pembelajaran seperti apa yang paling kamu inginkan?",
+    "options": [
+      { "majorId": "teknologi-rekayasa", "text": "Praktik merakit dan menguji suatu alat" },
+      { "majorId": "trpl", "text": "Membuat proyek aplikasi dari awal" },
+      { "majorId": "akuntansi-terapan", "text": "Menyusun laporan keuangan menggunakan aplikasi" },
+      { "majorId": "manajemen-bisnis", "text": "Simulasi mengelola sebuah usaha" },
+      { "majorId": "teknologi-laboratorium", "text": "Melakukan praktikum pemeriksaan laboratorium" },
+      { "majorId": "perhotelan", "text": "Simulasi pelayanan dan pengelolaan hotel" }
+    ]
+  }
+]
  }
 }
