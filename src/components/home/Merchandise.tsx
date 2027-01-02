@@ -36,37 +36,15 @@ export default function Merchandise({ items = merchandise }: MerchandiseProps) {
         {/* Header + Aset Chest & Backpack (dengan fallback rapi jika belum ada) */}
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <p className="font-display text-[10px] tracking-wider text-[var(--fe-indigo)]">
-              05 / ITEM SHOP
-            </p>
-            <h2 className="font-display mt-2.5 text-xl leading-snug text-black sm:text-2xl md:text-[28px]">
-              MERCHANDISE
-            </h2>
-            <p className="mt-2 text-sm text-black/85 md:text-[15px]">
-              Bawa pulang sedikit kenangan dari expo.
-            </p>
+            <p className="font-display text-[10px] tracking-wider text-[var(--fe-indigo)]">05 / ITEM SHOP</p>
+            <h2 className="font-display mt-2.5 text-xl leading-snug text-black sm:text-2xl md:text-[28px]">MERCHANDISE</h2>
+            <p className="mt-2 text-sm text-black/85 md:text-[15px]">Bawa pulang sedikit kenangan dari expo.</p>
           </div>
 
           {(!hideChest || !hideBackpack) && (
             <div className="flex items-end gap-2.5">
-              {!hideChest && (
-                <img
-                  src="/sprites/chest.png"
-                  alt=""
-                  aria-hidden="true"
-                  onError={() => setHideChest(true)}
-                  className="pixel-sprite h-12 w-auto object-contain sm:h-14"
-                />
-              )}
-              {!hideBackpack && (
-                <img
-                  src="/sprites/backpack.png"
-                  alt=""
-                  aria-hidden="true"
-                  onError={() => setHideBackpack(true)}
-                  className="pixel-sprite h-9 w-auto object-contain sm:h-11"
-                />
-              )}
+              {!hideChest && <img src="/sprites/chest.png" alt="" aria-hidden="true" onError={() => setHideChest(true)} className="pixel-sprite h-12 w-auto object-contain sm:h-14" />}
+              {!hideBackpack && <img src="/sprites/backpack.png" alt="" aria-hidden="true" onError={() => setHideBackpack(true)} className="pixel-sprite h-9 w-auto object-contain sm:h-11" />}
             </div>
           )}
         </div>
@@ -76,32 +54,20 @@ export default function Merchandise({ items = merchandise }: MerchandiseProps) {
           {items.map((item, idx) => {
             const isBroken = !item.image || Boolean(brokenImages[item.id]);
             const code = String(idx + 1).padStart(2, "0");
-            const hasForm = Boolean(item.formUrl && item.formUrl.trim());
             const hasWa = Boolean(item.whatsappUrl && item.whatsappUrl.trim());
-            const showActions = item.available && (hasForm || hasWa);
 
             return (
               <article key={item.id} className="flex flex-col">
                 {/* 1. Kotak Gambar 3:2 Seragam & Outline Tegas */}
                 <div className="relative flex aspect-[3/2] w-full items-center justify-center border-[3px] border-black bg-white p-5">
-                  <span className="font-display absolute top-2.5 left-3 text-[9px] text-[var(--fe-muted)]">
-                    {code}
-                  </span>
+                  <span className="font-display absolute top-2.5 left-3 text-[9px] text-[var(--fe-muted)]">{code}</span>
 
-                  {!item.available && (
-                    <span className="absolute top-2.5 right-3 border-2 border-black bg-[var(--fe-coral)] px-2 py-0.5 font-display text-[8px] text-white shadow-[2px_2px_0_#000]">
-                      HABIS
-                    </span>
-                  )}
+                  {!item.available && <span className="absolute top-2.5 right-3 border-2 border-black bg-[var(--fe-coral)] px-2 py-0.5 font-display text-[8px] text-white shadow-[2px_2px_0_#000]">HABIS</span>}
 
                   {isBroken ? (
                     <div className="flex flex-col items-center gap-2 text-center">
-                      <div className="flex h-16 w-16 items-center justify-center border-2 border-dashed border-black/40 bg-[var(--fe-sand)] font-display text-[10px] text-[var(--fe-muted)]">
-                        IMG
-                      </div>
-                      <span className="text-[11px] font-medium text-[var(--fe-muted)]">
-                        Foto segera hadir
-                      </span>
+                      <div className="flex h-16 w-16 items-center justify-center border-2 border-dashed border-black/40 bg-[var(--fe-sand)] font-display text-[10px] text-[var(--fe-muted)]">IMG</div>
+                      <span className="text-[11px] font-medium text-[var(--fe-muted)]">Foto segera hadir</span>
                     </div>
                   ) : (
                     /* Jangan beri .pixel-sprite agar foto merch WebP tetap halus */
@@ -121,16 +87,11 @@ export default function Merchandise({ items = merchandise }: MerchandiseProps) {
                 </div>
 
                 {/* 2. Rak Kayu Terpisah Per Kartu */}
-                <div
-                  aria-hidden="true"
-                  className="h-3 w-full border-x-[3px] border-b-[3px] border-black bg-[var(--fe-wood)] shadow-[0_3px_0_#000]"
-                />
+                <div aria-hidden="true" className="h-3 w-full border-x-[3px] border-b-[3px] border-black bg-[var(--fe-wood)] shadow-[0_3px_0_#000]" />
 
                 {/* 3. Baris Judul + Badge Harga Kontras Tinggi tanpa terpotong */}
                 <div className="mt-5 flex flex-wrap items-center justify-between gap-2">
-                  <h3 className="font-display text-xs leading-tight text-black sm:text-[13px]">
-                    {item.name}
-                  </h3>
+                  <h3 className="font-display text-xs leading-tight text-black sm:text-[13px]">{item.name}</h3>
                   <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap border-2 border-black bg-white px-2.5 py-1 font-display text-[10px] text-black shadow-[2px_2px_0_#000]">
                     <PixelCoin />
                     {formatRupiah(item.price)}
@@ -138,43 +99,18 @@ export default function Merchandise({ items = merchandise }: MerchandiseProps) {
                 </div>
 
                 {/* 4. Deskripsi — flex-1 memastikan tombol di bawah selalu sejajar */}
-                <p className="mt-3 flex-1 text-xs leading-relaxed text-black/85 sm:text-[13px]">
-                  {item.description}
-                </p>
+                <p className="mt-3 flex-1 text-xs leading-relaxed text-black/85 sm:text-[13px]">{item.description}</p>
 
-                {/* 5. Baris Tombol GFORM & ADMIN Sejajar Rata Bawah */}
+                {/* 5. Tombol Pesan ke Admin Sejajar Rata Bawah */}
                 <div className="mt-6">
                   {!item.available ? (
-                    <span className="pixel-btn w-full cursor-not-allowed border-2 border-black bg-[var(--fe-coral)] !px-2 !text-[10px] text-white opacity-90">
-                      HABIS / SEGERA
-                    </span>
-                  ) : showActions ? (
-                    <div className={`grid gap-3.5 ${hasForm && hasWa ? "grid-cols-2" : "grid-cols-1"}`}>
-                      {hasForm && (
-                        <a
-                          href={item.formUrl}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="pixel-btn pixel-btn-green w-full !px-2 !text-[10px]"
-                        >
-                          GFORM
-                        </a>
-                      )}
-                      {hasWa && (
-                        <a
-                          href={item.whatsappUrl}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="pixel-btn pixel-btn-coral w-full !px-2 !text-[10px]"
-                        >
-                          ADMIN
-                        </a>
-                      )}
-                    </div>
+                    <span className="pixel-btn pixel-btn-coral w-full cursor-not-allowed !px-2 !text-[10px] opacity-80">HABIS / SEGERA</span>
+                  ) : hasWa ? (
+                    <a href={item.whatsappUrl} target="_blank" rel="noreferrer" className="pixel-btn pixel-btn-coral w-full !px-2 !text-[10px]">
+                      PESAN KE ADMIN
+                    </a>
                   ) : (
-                    <span className="pixel-btn w-full cursor-not-allowed bg-[var(--fe-cream-light)] !px-2 !text-[10px] text-[var(--fe-muted)]">
-                      SEGERA
-                    </span>
+                    <span className="pixel-btn w-full cursor-not-allowed !px-2 !text-[10px] text-[var(--fe-muted)]">SEGERA</span>
                   )}
                 </div>
               </article>
@@ -184,10 +120,7 @@ export default function Merchandise({ items = merchandise }: MerchandiseProps) {
       </div>
 
       {/* Transisi tangga pixel bawah: krem (#FFE5B8) -> indigo (#495494) persis Home.png */}
-      <div
-        aria-hidden="true"
-        className="grid h-8 w-full grid-cols-12 items-end bg-[var(--fe-sand)] md:h-12"
-      >
+      <div aria-hidden="true" className="grid h-8 w-full grid-cols-12 items-end bg-[var(--fe-sand)] md:h-12">
         <div className="col-span-2 h-1/3 bg-[var(--fe-indigo)]" />
         <div className="col-span-2 h-2/3 bg-[var(--fe-indigo)]" />
         <div className="col-span-2 h-1/3 bg-[var(--fe-indigo)]" />

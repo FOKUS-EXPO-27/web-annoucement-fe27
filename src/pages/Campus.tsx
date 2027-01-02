@@ -28,8 +28,7 @@ export default function Campus() {
     [query, selectedCategory, selectedMode],
   );
 
-  const hasActiveFilter =
-    query.trim().length > 0 || selectedCategory !== "ALL" || selectedMode !== "ALL";
+  const hasActiveFilter = query.trim().length > 0 || selectedCategory !== "ALL" || selectedMode !== "ALL";
 
   const resetFilters = () => {
     setQuery("");
@@ -47,9 +46,7 @@ export default function Campus() {
           </Link>
           <p className="font-display mt-4 text-[10px] tracking-wider text-white/80">DIREKTORI KAMPUS</p>
           <h1 className="font-display mt-2 text-2xl leading-snug text-white sm:text-3xl md:text-[34px]">DAFTAR KAMPUS FE27</h1>
-          <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-white/85 md:text-[15px]">
-            Cari dan saring kampus partisipan berdasarkan kategori maupun mode kehadiran booth untuk merencanakan rute kunjunganmu di hari-H.
-          </p>
+          <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-white/85 md:text-[15px]">Cari dan saring kampus partisipan berdasarkan kategori maupun mode kehadiran booth untuk merencanakan rute kunjunganmu di hari-H.</p>
         </div>
       </section>
 
@@ -79,9 +76,7 @@ export default function Campus() {
         ) : (
           <div className="pixel-box mt-8 bg-white px-6 py-12 text-center">
             <p className="font-display text-sm text-[var(--fe-ink)]">KAMPUS TIDAK DITEMUKAN</p>
-            <p className="mx-auto mt-2.5 max-w-md text-sm text-[var(--fe-muted)]">
-              Tidak ada kampus yang cocok dengan kata kunci atau filter yang dipilih. Coba ganti kata kunci atau reset filter.
-            </p>
+            <p className="mx-auto mt-2.5 max-w-md text-sm text-[var(--fe-muted)]">Tidak ada kampus yang cocok dengan kata kunci atau filter yang dipilih. Coba ganti kata kunci atau reset filter.</p>
             <button type="button" onClick={resetFilters} className="pixel-btn pixel-btn-yellow mt-6">
               RESET FILTER
             </button>
