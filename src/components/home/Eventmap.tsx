@@ -33,7 +33,7 @@ const VENUE_INFO = {
   mapsUrl: "https://maps.app.goo.gl/MjALbjNCvcfLLWzU7",
   embedUrl:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3851.675804813877!2d113.86281191045231!3d-7.014461868681378!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd9e42ed910334f%3A0x877ebf4921663c31!2sGraha%20Wicaksana%20Abdi%20Negara%20(KORPRI)%20Sumenep!5e1!3m2!1sid!2sid!4v1798167076459!5m2!1sid!2sid",
-  denahImage: "/images/denah/denah-hari-h.webp",
+  denahImage: "/images/denah/denah-hari-h.png",
 };
 
 function getCategoryStyle(category: Exclude<MapCategory, "SEMUA">) {
@@ -69,9 +69,7 @@ function DenahSchematic({ activeCategory, compact = false }: { activeCategory: M
       </div>
 
       {/* Main Stage */}
-      <div className="mx-auto mb-5 flex max-w-sm items-center justify-center border-[3px] border-black bg-[var(--fe-yellow)] px-4 py-2.5 text-center font-display text-[10px] text-black sm:text-xs">
-        MAIN STAGE
-      </div>
+      <div className="mx-auto mb-5 flex max-w-sm items-center justify-center border-[3px] border-black bg-[var(--fe-yellow)] px-4 py-2.5 text-center font-display text-[10px] text-black sm:text-xs">MAIN STAGE</div>
 
       <div className={`grid gap-4 ${compact ? "grid-cols-1" : "grid-cols-[1.6fr_0.9fr]"}`}>
         {/* Booth Baris A & B */}
@@ -83,11 +81,7 @@ function DenahSchematic({ activeCategory, compact = false }: { activeCategory: M
                 const isMatch = activeCategory === "SEMUA" || activeCategory === b.category;
                 const colors = getCategoryStyle(b.category);
                 return (
-                  <div
-                    key={b.code}
-                    style={colors}
-                    className={`border-2 border-black px-2 py-3 text-center transition-opacity ${isMatch ? "opacity-100" : "opacity-20"}`}
-                  >
+                  <div key={b.code} style={colors} className={`border-2 border-black px-2 py-3 text-center transition-opacity ${isMatch ? "opacity-100" : "opacity-20"}`}>
                     <p className="font-display text-[8px] sm:text-[9px]">{b.code}</p>
                     <p className="mt-1 text-[8px] font-semibold opacity-90">NEGERI</p>
                   </div>
@@ -103,11 +97,7 @@ function DenahSchematic({ activeCategory, compact = false }: { activeCategory: M
                 const isMatch = activeCategory === "SEMUA" || activeCategory === b.category;
                 const colors = getCategoryStyle(b.category);
                 return (
-                  <div
-                    key={b.code}
-                    style={colors}
-                    className={`border-2 border-black px-2 py-3 text-center transition-opacity ${isMatch ? "opacity-100" : "opacity-20"}`}
-                  >
+                  <div key={b.code} style={colors} className={`border-2 border-black px-2 py-3 text-center transition-opacity ${isMatch ? "opacity-100" : "opacity-20"}`}>
                     <p className="font-display text-[8px] sm:text-[9px]">{b.code}</p>
                     <p className="mt-1 text-[8px] font-semibold opacity-90">NEGERI</p>
                   </div>
@@ -124,11 +114,7 @@ function DenahSchematic({ activeCategory, compact = false }: { activeCategory: M
               const isMatch = activeCategory === "SEMUA" || activeCategory === slot.category;
               const colors = getCategoryStyle(slot.category);
               return (
-                <div
-                  key={slot.label}
-                  style={colors}
-                  className={`flex-1 border-2 border-black px-3 py-2.5 transition-opacity ${isMatch ? "opacity-100" : "opacity-20"}`}
-                >
+                <div key={slot.label} style={colors} className={`flex-1 border-2 border-black px-3 py-2.5 transition-opacity ${isMatch ? "opacity-100" : "opacity-20"}`}>
                   <p className="font-display text-[9px]">{slot.label}</p>
                   <p className="mt-1 text-[10px] opacity-90">{slot.sub}</p>
                 </div>
@@ -140,15 +126,9 @@ function DenahSchematic({ activeCategory, compact = false }: { activeCategory: M
 
       {/* Area Bawah: Registrasi, Pintu Masuk & F&B */}
       <div className="mt-5 grid grid-cols-3 items-center gap-3 border-t-2 border-dashed border-black/30 pt-4">
-        <div className="border-2 border-black bg-[#f2bfa0] px-2.5 py-2 text-center font-display text-[8px] text-black sm:text-[9px]">
-          REGISTRASI
-        </div>
-        <p className="text-center font-display text-[8px] text-[var(--fe-indigo)] sm:text-[9px]">
-          ▲ PINTU MASUK
-        </p>
-        <div className="border-2 border-black bg-[var(--fe-sand)] px-2.5 py-2 text-center font-display text-[8px] text-black sm:text-[9px]">
-          F&amp;B
-        </div>
+        <div className="border-2 border-black bg-[#f2bfa0] px-2.5 py-2 text-center font-display text-[8px] text-black sm:text-[9px]">REGISTRASI</div>
+        <p className="text-center font-display text-[8px] text-[var(--fe-indigo)] sm:text-[9px]">▲ PINTU MASUK</p>
+        <div className="border-2 border-black bg-[var(--fe-sand)] px-2.5 py-2 text-center font-display text-[8px] text-black sm:text-[9px]">F&amp;B</div>
       </div>
 
       <p className="mt-3 text-center text-[10px] text-[var(--fe-muted)]">
@@ -319,11 +299,7 @@ export default function EventMap() {
             {/* Area Viewport Peta Scrollable */}
             <div className="mx-4 flex-1 overflow-auto border-[3px] border-black bg-white p-3 sm:mx-6 sm:p-4">
               <div style={{ width: `${zoom * 100}%` }} className="min-w-full transition-[width] duration-150">
-                {imgError ? (
-                  <DenahSchematic activeCategory={activeCategory} />
-                ) : (
-                  <img src={VENUE_INFO.denahImage} alt="Denah booth FOKUS EXPO 2027 diperbesar" onError={() => setImgError(true)} className="h-auto w-full object-contain" />
-                )}
+                {imgError ? <DenahSchematic activeCategory={activeCategory} /> : <img src={VENUE_INFO.denahImage} alt="Denah booth FOKUS EXPO 2027 diperbesar" onError={() => setImgError(true)} className="h-auto w-full object-contain" />}
               </div>
             </div>
 
@@ -340,9 +316,7 @@ export default function EventMap() {
                       onClick={() => setActiveCategory(item.id)}
                       style={{ backgroundColor: item.bg, color: item.text }}
                       className={`inline-flex min-h-[44px] shrink-0 cursor-pointer items-center gap-1.5 border-[3px] border-black px-3.5 py-1.5 font-display text-[9px] transition-transform ${
-                        isActive
-                          ? "-translate-y-0.5 shadow-[0_4px_0_#000] ring-2 ring-black ring-offset-2 ring-offset-[var(--fe-sand)]"
-                          : "opacity-85 shadow-[0_2px_0_#000] hover:opacity-100"
+                        isActive ? "-translate-y-0.5 shadow-[0_4px_0_#000] ring-2 ring-black ring-offset-2 ring-offset-[var(--fe-sand)]" : "opacity-85 shadow-[0_2px_0_#000] hover:opacity-100"
                       }`}
                     >
                       {item.label}
