@@ -448,7 +448,7 @@ export const universities: University[] = [
         category: "NEGERI",
         status: "OFFLINE",
         location: "Surabaya, Jawa Timur",
-        logo: "/images/universities/uinsa.webp",
+        logo: "public/images/denah/UIN SUNAN AMPEL SURABAYA.png",
         booth: 6,
         description:
             "Universitas Islam Negeri Sunan Ampel Surabaya merupakan perguruan tinggi negeri yang mengembangkan pendidikan dalam berbagai bidang, meliputi teknologi, kesehatan, ekonomi, ilmu sosial, humaniora, sains, dan keislaman.",
@@ -527,7 +527,7 @@ export const universities: University[] = [
         category: "NEGERI",
         status: "OFFLINE",
         location: "Sukolilo, Surabaya, Jawa Timur",
-        logo: "/images/universities/pens.webp",
+        logo: "public/images/denah/Politeknik Elektronika Negeri Surabaya.png",
         booth: 7,
         description:
             "Politeknik Elektronika Negeri Surabaya merupakan perguruan tinggi vokasi negeri yang berfokus pada bidang elektronika, telekomunikasi, informatika, komputer, energi, multimedia, dan teknologi rekayasa.",
@@ -569,7 +569,7 @@ export const universities: University[] = [
         category: "NEGERI",
         status: "OFFLINE",
         location: "Sukolilo, Surabaya, Jawa Timur",
-        logo: "/images/universities/ppns.webp",
+        logo: "public/images/denah/Politeknik Perkapalan Negeri Surabaya.png",
         booth: 8,
         description:
             "Politeknik Perkapalan Negeri Surabaya merupakan perguruan tinggi vokasi negeri yang berfokus pada bidang teknologi perkapalan, manufaktur, pengelasan, keselamatan kerja, energi, dan rekayasa industri.",
@@ -605,7 +605,7 @@ export const universities: University[] = [
         category: "NEGERI",
         status: "OFFLINE",
         location: "Malang, Jawa Timur",
-        logo: "/images/universities/ub.webp",
+        logo: "public/images/denah/UB_Logo.png",
         booth: 9,
         description: "Universitas Brawijaya merupakan perguruan tinggi negeri yang berlokasi di Malang, Jawa Timur.",
         majors: [
@@ -825,7 +825,7 @@ export const universities: University[] = [
         category: "NEGERI",
         status: "OFFLINE",
         location: "Malang, Jawa Timur",
-        logo: "/images/universities/polinema.webp",
+        logo: "public/images/denah/POLITEKNIK NEGERI MALANG.png",
         booth: 11,
         description: "Politeknik Negeri Malang merupakan perguruan tinggi vokasi negeri yang berfokus pada pendidikan terapan.",
         majors: [
@@ -890,7 +890,7 @@ export const universities: University[] = [
         category: "NEGERI",
         status: "OFFLINE",
         location: "Malang, Jawa Timur",
-        logo: "/images/universities/uin-malang.webp",
+        logo: "public/images/denah/UIN Maulana Malik Ibrahim Malang.png",
         booth: 12,
         description: "UIN Maulana Malik Ibrahim Malang merupakan perguruan tinggi Islam negeri yang menyelenggarakan pendidikan dalam berbagai bidang ilmu.",
         majors: [
@@ -1945,7 +1945,7 @@ export const universities: University[] = [
         category: "NEGERI",
         status: "OFFLINE",
         location: "Sleman, DI Yogyakarta",
-        logo: "",
+        logo: "public/images/denah/UNIVERSITAS NEGERI YOGYAKARTA.png",
         description: "Perguruan tinggi negeri yang memiliki program studi pendidikan, teknologi, ekonomi, sosial, kesehatan, dan seni.",
         majors: [
             // TECH
