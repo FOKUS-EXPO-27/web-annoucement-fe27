@@ -51,8 +51,8 @@ export default function About() {
             )}
           </div>
 
-          {/* Kanan: Detail Acara Final */}
-          <div className="flex flex-col items-start lg:items-end lg:pt-2">
+          {/* Kanan: Detail Acara rata tengah vertikal */}
+          <div className="flex flex-col items-center lg:self-center lg:items-end">
             <div className="pixel-box-sm w-full max-w-sm bg-white p-4 sm:p-5">
               <p className="font-display text-[9px] tracking-wider text-[var(--fe-indigo)]">DETAIL ACARA</p>
               <dl className="mt-3 space-y-3">

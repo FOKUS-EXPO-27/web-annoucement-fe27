@@ -1,18 +1,14 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import CampusModal from "../components/campus/CampusModal";
-import {
-  CATEGORY_META,
-  getBoothLabel,
-  getCampusInitials,
-} from "../components/campus/campusHelpers";
+import { CATEGORY_META, getBoothLabel, getCampusInitials } from "../components/campus/campusHelpers";
 import About from "../components/home/About";
 import BannerCTA from "../components/home/BannerCTA";
 import EventMap from "../components/home/Eventmap";
 import Hero from "../components/home/Hero";
 import Merchandise from "../components/home/Merchandise";
 import Rundown from "../components/home/Rundown";
-import Sponsors from "../components/home/Sponsors";
+import InfographicPoster from "../components/home/InfographicPoster";
 import { universities } from "../data/universities";
 import { filterCampus } from "../lib/filterCampus";
 import type { CampusCategory, University } from "../types/fe27";
@@ -44,38 +40,20 @@ export default function Home() {
     <>
       <Hero />
       <About />
-      <Sponsors />
+      <InfographicPoster />
       <EventMap />
 
       {/* 03 / Inventory Kampus (#kampus) — persis Desktop/Home.png & Mobile/Home.png */}
-      <section
-        id="kampus"
-        className="border-t-2 border-dashed border-black/25 bg-white py-14 text-black md:py-20"
-      >
+      <section id="kampus" className="border-t-2 border-dashed border-black/25 bg-white py-14 text-black md:py-20">
         <div className="mx-auto max-w-6xl px-4 md:px-6">
-          <p className="font-display text-[10px] tracking-wider text-[var(--fe-indigo)]">
-            03 / INVENTORY KAMPUS
-          </p>
-          <h2 className="font-display mt-2.5 text-xl leading-snug text-black sm:text-2xl md:text-[28px]">
-            KAMPUS PARTISIPAN
-          </h2>
-          <p className="mt-2 max-w-xl text-sm text-[var(--fe-muted)]">
-            Cari nama kampus dan catat kode booth-nya.
-          </p>
+          <p className="font-display text-[10px] tracking-wider text-[var(--fe-indigo)]">03 / INVENTORY KAMPUS</p>
+          <h2 className="font-display mt-2.5 text-xl leading-snug text-black sm:text-2xl md:text-[28px]">KAMPUS PARTISIPAN</h2>
+          <p className="mt-2 max-w-xl text-sm text-[var(--fe-muted)]">Cari nama kampus dan catat kode booth-nya.</p>
 
           {/* Search Bar + Filter Chips + Counter */}
           <div className="mt-6 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex w-full max-w-md items-center gap-2.5 border-[3px] border-black bg-[var(--fe-cream-light)] px-3.5 py-2.5 shadow-[3px_3px_0_#000]">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="3"
-                aria-hidden="true"
-                className="shrink-0 text-[var(--fe-indigo)]"
-              >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden="true" className="shrink-0 text-[var(--fe-indigo)]">
                 <circle cx="11" cy="11" r="7" />
                 <line x1="20" y1="20" x2="16.2" y2="16.2" />
               </svg>
@@ -101,27 +79,15 @@ export default function Home() {
                     onClick={() => setSelectedCategory(option.id)}
                     style={isActive && meta ? { backgroundColor: meta.bg, color: meta.text } : undefined}
                     className={`inline-flex min-h-[40px] cursor-pointer items-center gap-1.5 border-2 border-black px-3 py-1 font-display text-[8px] whitespace-nowrap transition-transform sm:text-[9px] ${
-                      isActive
-                        ? meta
-                          ? "shadow-[0_2px_0_#000]"
-                          : "bg-black text-white shadow-[0_2px_0_#000]"
-                        : "bg-white text-black hover:bg-[var(--fe-sand)]"
+                      isActive ? (meta ? "shadow-[0_2px_0_#000]" : "bg-black text-white shadow-[0_2px_0_#000]") : "bg-white text-black hover:bg-[var(--fe-sand)]"
                     }`}
                   >
-                    {!isActive && meta && (
-                      <span
-                        className="inline-block h-2.5 w-2.5 border border-black"
-                        style={{ backgroundColor: meta.bg }}
-                        aria-hidden="true"
-                      />
-                    )}
+                    {!isActive && meta && <span className="inline-block h-2.5 w-2.5 border border-black" style={{ backgroundColor: meta.bg }} aria-hidden="true" />}
                     {option.label}
                   </button>
                 );
               })}
-              <span className="ml-1 font-display text-[8px] text-[var(--fe-muted)]">
-                {filteredCampuses.length} KAMPUS
-              </span>
+              <span className="ml-1 font-display text-[8px] text-[var(--fe-muted)]">{filteredCampuses.length} KAMPUS</span>
             </div>
           </div>
 
@@ -135,65 +101,29 @@ export default function Home() {
                 const boothLabel = getBoothLabel(campus);
 
                 return (
-                  <div
-                    key={campus.id}
-                    className="flex items-center justify-between gap-3 border-b-2 border-dashed border-black/30 py-3.5"
-                  >
+                  <div key={campus.id} className="flex items-center justify-between gap-3 border-b-2 border-dashed border-black/30 py-3.5">
                     <div className="flex min-w-0 items-center gap-3">
                       <div className="flex h-11 w-11 shrink-0 items-center justify-center border-2 border-black bg-[var(--fe-indigo)] p-1 text-white">
                         {isBroken ? (
-                          <span
-                            className={`font-display text-center leading-tight ${
-                              initials.length > 4 ? "text-[6.5px]" : "text-[8px]"
-                            }`}
-                          >
-                            {initials}
-                          </span>
+                          <span className={`font-display text-center leading-tight ${initials.length > 4 ? "text-[6.5px]" : "text-[8px]"}`}>{initials}</span>
                         ) : (
-                          <img
-                            src={campus.logo}
-                            alt={`Logo ${campus.name}`}
-                            loading="lazy"
-                            onError={() =>
-                              setBrokenLogoIds((prev) => ({ ...prev, [campus.id]: true }))
-                            }
-                            className="max-h-full max-w-full bg-white object-contain p-0.5"
-                          />
+                          <img src={campus.logo} alt={`Logo ${campus.name}`} loading="lazy" onError={() => setBrokenLogoIds((prev) => ({ ...prev, [campus.id]: true }))} className="max-h-full max-w-full bg-white object-contain p-0.5" />
                         )}
                       </div>
 
                       <div className="min-w-0">
                         <div className="flex flex-wrap items-center gap-1.5">
-                          <span className="font-display text-[11px] text-black">
-                            {initials}
-                          </span>
-                          <span
-                            className={`border border-black px-1.5 py-0.5 font-display text-[7px] ${
-                              campus.status === "OFFLINE"
-                                ? "bg-[var(--fe-sand)] text-black"
-                                : "bg-[var(--fe-indigo)] text-white"
-                            }`}
-                          >
-                            {boothLabel}
-                          </span>
-                          <span
-                            style={{ backgroundColor: meta.bg, color: meta.text }}
-                            className="hidden border border-black px-1.5 py-0.5 font-display text-[7px] sm:inline-block"
-                          >
+                          <span className="font-display text-[11px] text-black">{initials}</span>
+                          <span className={`border border-black px-1.5 py-0.5 font-display text-[7px] ${campus.status === "OFFLINE" ? "bg-[var(--fe-sand)] text-black" : "bg-[var(--fe-indigo)] text-white"}`}>{boothLabel}</span>
+                          <span style={{ backgroundColor: meta.bg, color: meta.text }} className="hidden border border-black px-1.5 py-0.5 font-display text-[7px] sm:inline-block">
                             {meta.label}
                           </span>
                         </div>
-                        <p className="mt-0.5 truncate text-xs text-[var(--fe-muted)]">
-                          {campus.name}
-                        </p>
+                        <p className="mt-0.5 truncate text-xs text-[var(--fe-muted)]">{campus.name}</p>
                       </div>
                     </div>
 
-                    <button
-                      type="button"
-                      onClick={() => setActiveCampus(campus)}
-                      className="pixel-btn pixel-btn-yellow !min-h-[40px] shrink-0 !px-3 !py-1.5 !text-[8px] sm:!px-4 sm:!text-[9px]"
-                    >
+                    <button type="button" onClick={() => setActiveCampus(campus)} className="pixel-btn pixel-btn-yellow !min-h-[40px] shrink-0 !px-3 !py-1.5 !text-[8px] sm:!px-4 sm:!text-[9px]">
                       <span className="sm:hidden">DETAIL</span>
                       <span className="hidden sm:inline">LIHAT DETAIL</span>
                     </button>
@@ -218,10 +148,7 @@ export default function Home() {
           )}
 
           <div className="mt-8 flex justify-center md:justify-end">
-            <Link
-              to="/kampus"
-              className="font-display inline-flex items-center gap-2 text-[10px] text-[var(--fe-indigo)] hover:underline"
-            >
+            <Link to="/kampus" className="font-display inline-flex items-center gap-2 text-[10px] text-[var(--fe-indigo)] hover:underline">
               LIHAT DIREKTORI LENGKAP →
             </Link>
           </div>
