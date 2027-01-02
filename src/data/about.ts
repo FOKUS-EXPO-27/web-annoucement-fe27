@@ -6,56 +6,52 @@ export const aboutInfo: AboutInfo = {
   subtitle: "Explore Your Future, Discover Your Potential",
 
   description:
-    "Expo FE 27 merupakan sebuah acara yang menghadirkan berbagai informasi mengenai dunia perkuliahan dan pilihan pendidikan tinggi. Melalui acara ini, peserta dapat mengenal berbagai universitas, memperoleh informasi mengenai program studi, serta mengeksplorasi peluang pendidikan untuk masa depan mereka.",
+    "FOKUS EXPO 2027 merupakan sebuah acara yang menghadirkan berbagai informasi mengenai dunia perkuliahan dan pilihan pendidikan tinggi. Melalui acara ini, peserta dapat mengenal berbagai universitas, memperoleh informasi mengenai program studi, serta mengeksplorasi peluang pendidikan untuk masa depan mereka.",
 
-  theme: "[Masukkan tema resmi Expo FE 27]",
+  theme: "QUESTORIA",
 
   objectives: [
     "Memberikan informasi mengenai berbagai universitas dan program studi.",
     "Membantu siswa mengenali minat dan potensi akademik mereka.",
     "Memperkenalkan lingkungan dan kehidupan perkuliahan.",
-    "Memberikan kesempatan bagi peserta untuk berinteraksi dengan perwakilan universitas."
+    "Memberikan kesempatan bagi peserta untuk berinteraksi dengan perwakilan universitas.",
   ],
 
   highlights: [
     {
       title: "University Exhibition",
-      description:
-        "Menghadirkan berbagai universitas untuk memberikan informasi mengenai institusi dan program studi."
+      description: "Menghadirkan berbagai universitas untuk memberikan informasi mengenai institusi dan program studi.",
     },
     {
       title: "Find Your Major",
-      description:
-        "Membantu peserta mengeksplorasi pilihan jurusan berdasarkan minat dan ketertarikan mereka."
+      description: "Membantu peserta mengeksplorasi pilihan jurusan berdasarkan minat dan ketertarikan mereka.",
     },
     {
       title: "Event Activities",
-      description:
-        "Menghadirkan berbagai kegiatan menarik selama acara berlangsung."
+      description: "Menghadirkan berbagai kegiatan menarik selama acara berlangsung.",
     },
     {
       title: "Merchandise",
-      description:
-        "Menyediakan merchandise resmi Expo FE 27."
-    }
+      description: "Menyediakan merchandise resmi FOKUS EXPO 2027.",
+    },
   ],
 
   eventInfo: [
     {
       label: "Event",
-      value: "Expo FE 27"
+      value: "FOKUS EXPO 2027",
     },
     {
       label: "Date",
-      value: "[Tanggal pelaksanaan]"
+      value: "[Tanggal pelaksanaan]",
     },
     {
       label: "Location",
-      value: "[Lokasi pelaksanaan]"
+      value: "[Lokasi pelaksanaan]",
     },
     {
       label: "Organizer",
-      value: "[Nama penyelenggara]"
-    }
-  ]
+      value: "[Nama penyelenggara]",
+    },
+  ],
 };

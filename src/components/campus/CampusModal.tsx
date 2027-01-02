@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import type { University } from "../../types/fe27";
+import { majorTagsByUniversity, type MajorTag } from "../../data/majorTags";
 import { CATEGORY_META, formatBooth, getBoothLabel, getCampusInitials } from "./campusHelpers";
 
 interface CampusModalProps {
@@ -8,33 +9,16 @@ interface CampusModalProps {
   onClose: () => void;
 }
 
-const MAJOR_CLUSTER_BADGE = [
-  { key: "TECH", bg: "#9ab5ff", text: "#000000" },
-  { key: "BIZ", bg: "#ffe77a", text: "#000000" },
-  { key: "HEALTH", bg: "#28c24e", text: "#000000" },
-  { key: "SOC", bg: "#d86c70", text: "#ffffff" },
-  { key: "ART", bg: "#f4b48e", text: "#000000" },
-];
-
-function inferClusterBadge(major: string, index: number) {
-  const m = major.toLowerCase();
-  if (m.includes("info") || m.includes("komp") || m.includes("elektr") || m.includes("perangkat") || m.includes("computer")) {
-    return MAJOR_CLUSTER_BADGE[0];
-  }
-  if (m.includes("bisnis") || m.includes("manajemen") || m.includes("akuntan") || m.includes("ekonom") || m.includes("keuangan")) {
-    return MAJOR_CLUSTER_BADGE[1];
-  }
-  if (m.includes("dokter") || m.includes("rawat") || m.includes("biomed") || m.includes("kesehatan")) {
-    return MAJOR_CLUSTER_BADGE[2];
-  }
-  if (m.includes("psiko") || m.includes("hukum") || m.includes("pembangunan") || m.includes("komunikasi") || m.includes("aset")) {
-    return MAJOR_CLUSTER_BADGE[3];
-  }
-  if (m.includes("desain") || m.includes("dkv") || m.includes("arsitek")) {
-    return MAJOR_CLUSTER_BADGE[4];
-  }
-  return MAJOR_CLUSTER_BADGE[index % MAJOR_CLUSTER_BADGE.length];
-}
+const TAG_BADGE_MAP: Record<MajorTag, { key: MajorTag; bg: string; text: string }> = {
+  TECH: { key: "TECH", bg: "var(--fe-cluster-tech)", text: "#000000" },
+  HEALTH: { key: "HEALTH", bg: "var(--fe-cluster-health)", text: "#000000" },
+  BIZ: { key: "BIZ", bg: "var(--fe-cluster-biz)", text: "#000000" },
+  SOC: { key: "SOC", bg: "var(--fe-cluster-soc)", text: "#ffffff" },
+  ART: { key: "ART", bg: "var(--fe-cluster-art)", text: "#000000" },
+  SCIENCE: { key: "SCIENCE", bg: "#a78bfa", text: "#000000" },
+  RELIGION: { key: "RELIGION", bg: "#5eead4", text: "#000000" },
+  VOCATIONAL: { key: "VOCATIONAL", bg: "#fdba74", text: "#000000" },
+};
 
 export default function CampusModal({ campus, onClose }: CampusModalProps) {
   const [brokenLogoId, setBrokenLogoId] = useState<number | null>(null);
@@ -162,13 +146,16 @@ export default function CampusModal({ campus, onClose }: CampusModalProps) {
             {campus.majors.length > 0 ? (
               <ul className="mt-4 divide-y-2 divide-dashed divide-black/25 border-t-2 border-dashed border-black/25">
                 {campus.majors.map((major, idx) => {
-                  const badge = inferClusterBadge(major, idx);
+                  const tag = majorTagsByUniversity[campus.id]?.[major];
+                  const badge = tag ? TAG_BADGE_MAP[tag] : null;
                   return (
-                    <li key={major} className="flex items-center justify-between gap-3 py-2.5 text-xs font-semibold text-black sm:text-sm">
+                    <li key={`${major}-${idx}`} className="flex items-center justify-between gap-3 py-2.5 text-xs font-semibold text-black sm:text-sm">
                       <span>{major}</span>
-                      <span style={{ backgroundColor: badge.bg, color: badge.text }} className="shrink-0 border border-black px-2 py-0.5 font-display text-[7px]">
-                        {badge.key}
-                      </span>
+                      {badge && (
+                        <span style={{ backgroundColor: badge.bg, color: badge.text }} className="shrink-0 border border-black px-2 py-0.5 font-display text-[7px]">
+                          {badge.key}
+                        </span>
+                      )}
                     </li>
                   );
                 })}

@@ -36,9 +36,8 @@ export default function Merchandise({ items = merchandise }: MerchandiseProps) {
         {/* Header + Aset Chest & Backpack (dengan fallback rapi jika belum ada) */}
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <p className="font-display text-[10px] tracking-wider text-[var(--fe-indigo)]">05 / ITEM SHOP</p>
+            <p className="font-display text-[10px] tracking-wider text-[var(--fe-indigo)]">ITEM SHOP</p>
             <h2 className="font-display mt-2.5 text-xl leading-snug text-black sm:text-2xl md:text-[28px]">MERCHANDISE</h2>
-            <p className="mt-2 text-sm text-black/85 md:text-[15px]">Bawa pulang sedikit kenangan dari expo.</p>
           </div>
 
           {(!hideChest || !hideBackpack) && (

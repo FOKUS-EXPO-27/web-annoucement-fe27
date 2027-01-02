@@ -9,7 +9,7 @@ export default function About() {
 
   const eventRows = [
     { label: "HARI & TANGGAL", value: "Jumat, 15 Januari 2027 (08:30–21:05 WIB)" },
-    { label: "VENUE", value: "Graha Wicaksana Abdi Negara, Sumenep, Jawa Timur" },
+    { label: "VENUE", value: "Graha Wicaksana Abdi Negara (KORRI), Sumenep, Jawa Timur" },
   ];
 
   // Tambahkan item non-placeholder lain dari aboutInfo.eventInfo bila bukan duplikat Date/Location
@@ -27,7 +27,7 @@ export default function About() {
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12">
           {/* Kiri: Deskripsi Utama dari aboutInfo */}
           <div>
-            <p className="font-display text-[10px] tracking-wider text-[var(--fe-indigo)]">01 / TENTANG FE</p>
+            <p className="font-display text-[10px] tracking-wider text-[var(--fe-indigo)]">TENTANG FE</p>
             <h2 className="font-display mt-2.5 text-xl leading-snug text-black sm:text-2xl md:text-[28px]">{aboutInfo.title.toUpperCase()}</h2>
 
             <div className="mt-5 flex items-center gap-2.5">
